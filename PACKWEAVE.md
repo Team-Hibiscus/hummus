@@ -1,6 +1,6 @@
 # Hummus
 
-**Minecraft 1.21.1 · NeoForge 21.1.253**, 151 mods (19 dependencies), 8 resource packs
+**Minecraft 1.21.1 · NeoForge 21.1.253**, 152 mods (19 dependencies), 8 resource packs
 
 ## Contents
 
@@ -132,6 +132,7 @@
 - [ReNether](https://modrinth.com/project/renether) `2.2`
 - [Resettable Trial Vaults & Spawners](https://modrinth.com/project/resettable-trial-vaults-spawners) `1.1.0`
 - [Retro Vibes](https://modrinth.com/project/retro-vibes) `1.0.0`
+- [Rosen](https://modrinth.com/project/rosen) `1.1.0`
 - [ScalableLux](https://modrinth.com/project/scalablelux) `0.3.0-alpha.0.8+1.21.1`
 - [Scholar](https://modrinth.com/project/scholar) `1.2.11`
 - [Screenshot Gallery](https://modrinth.com/project/screenshot-gallery) `2.1+neoforge`

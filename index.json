@@ -557,6 +557,10 @@
       "sha1": "a98f281ffee9125f39d02ec4341c478f86139ec7"
     },
     {
+      "path": "content/mods/rosen.json",
+      "sha1": "a9ee7c636a1b08127d8abc88cafbc96c11fe50a6"
+    },
+    {
       "path": "content/mods/scalablelux.json",
       "sha1": "7224d794c6f6654fede56f642dd4cd4ab5c3ecab"
     },
@@ -2331,6 +2335,10 @@
     {
       "path": "overrides/config/paxi/datapacks/hummus_external_datapack/data/farmersdelight/recipe/salvaging/bricks.json",
       "sha1": "6af98280cb00e25b4199570b04c63d097380425f"
+    },
+    {
+      "path": "overrides/config/paxi/datapacks/hummus_external_datapack/data/fintastic/worldgen/configured_feature/aquatic_moss_patch_placed.json",
+      "sha1": "a7035034eaa52bb45207cdc40aea75f688b2fea9"
     },
     {
       "path": "overrides/config/paxi/datapacks/hummus_external_datapack/data/fintastic/worldgen/configured_feature/duckweed_key.json",

@@ -1,0 +1,23 @@
+{
+  "name": "Rosen",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "JGKQQ8JK",
+      "slug": "rosen",
+      "versionId": "ODjMIoTN",
+      "versionNumber": "1.1.0",
+      "filename": "rosen-neoforge-1.21.1-1.1.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/JGKQQ8JK/versions/ODjMIoTN/rosen-neoforge-1.21.1-1.1.0.jar",
+      "sha1": "76962f06fa188ae21f12c5ea93e7b7ef96471c25",
+      "sha512": "5c304afd0424971d571ee34119002e3af524f8a7c5398270c59efcc2cb15aeeb29b52f64973129f129110c6b019c10688fac3868416b2df1bf5b7a20a73b10bb",
+      "fileSize": 1394155
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}
