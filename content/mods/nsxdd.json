@@ -1,0 +1,23 @@
+{
+  "name": "Nature's Spirit x Dye Depot",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "tEWG5nd2",
+      "slug": "nsxdd",
+      "versionId": "tj2M6mwO",
+      "versionNumber": "1.0.0",
+      "filename": "ns_dye_depot-1.0.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/tEWG5nd2/versions/tj2M6mwO/ns_dye_depot-1.0.0.jar",
+      "sha1": "18e5419399310b5335af01cabb7000f8aef8a633",
+      "sha512": "89cb9641c682ea6070942c2bcef26a5a8e8afe9fc2d5de502614d0565ac73ad1c5aed69d4df1b74b668b9f8fffb59d78ecd9aa135e164df754c17e40a26aff96",
+      "fileSize": 498819
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

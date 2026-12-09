@@ -1,6 +1,6 @@
 # Hummus
 
-**Minecraft 1.21.1 · NeoForge 21.1.253**, 152 mods (19 dependencies), 8 resource packs
+**Minecraft 1.21.1 · NeoForge 21.1.253**, 158 mods (19 dependencies), 7 resource packs
 
 ## Contents
 
@@ -12,23 +12,24 @@
 - [Amendments](https://modrinth.com/project/amendments) `1.21-2.2.7`
 - [Ancestral](https://modrinth.com/project/ancestral) `1.0.0`
 - [Architect's Palette](https://modrinth.com/project/architects-palette) `1.4.0-beta.5N`
+- [Asphodel API](https://modrinth.com/project/asphodel-api) `1.4.2+1.21.1-neoforge`
 - [Audaki Cart Engine (Faster Minecarts)](https://modrinth.com/project/audaki-cart-engine) `3.1.1`
 - [bad packets](https://modrinth.com/project/badpackets) `neo-0.8.2`
 - [BadOptimizations](https://modrinth.com/project/badoptimizations) `2.4.1`
 - [Bathymetry](https://modrinth.com/project/bathymetry) `1.0.5+1.21.1+neoforge`
 - [Bear's Storage Crates](https://modrinth.com/project/bears-storage-crates) `1.0.3`
+- [Better Biome Blend](https://modrinth.com/project/better-biome-blend) `1.21.1-1.4.1-neoforge`
 - [Better Block Entities](https://modrinth.com/project/better-block-entities) `1.3.4+mc1.21.1`
 - [Better F1 Reborn](https://modrinth.com/project/better-f1-reborn) `1.1`
+- [Better ModList](https://modrinth.com/project/better-modlist) `21.1.5`
 - [Better Smithing Table](https://modrinth.com/project/bettersmithingtable) `2.2.1+1.21.1`
 - [Better Tridents](https://modrinth.com/project/better-tridents) `v21.1.0-1.21.1-NeoForge`
 - [Biome Tinted Ice](https://modrinth.com/project/biome-tinted-ice) `1.21.1_1.0.0`
 - [Brick & Mortar](https://modrinth.com/project/brick-and-mortar) `1.3.1-1.21.1-neoforge`
 - [Caelum](https://modrinth.com/project/caelum) `3.0.0.7`
-- [Cascades](https://modrinth.com/project/hybrid-beta) `1.0.4.1+mod`
 - [Cloud Layers](https://modrinth.com/project/cloud-layers) `2.1`
 - [Clutter No More](https://modrinth.com/project/clutternomore) `3.1.3+1.21.1-neoforge`
 - [Combat Nouveau](https://modrinth.com/project/combat-nouveau) `v21.1.2-1.21.1-NeoForge`
-- [Comprogrammer (Programmer Art Mod Compat Compliation)](https://modrinth.com/project/cavegrammersuperpack) `C1.5.1`
 - [Concurrent Chunk Management Engine (NeoForge)](https://modrinth.com/project/c2me-neoforge) `0.4.0-alpha.0.124+1.21.1`
 - [Continuity](https://modrinth.com/project/continuity) `3.0.0+1.21.neoforge`
 - [Cool Rain Reforged](https://modrinth.com/project/cool-rain-reforged) `1.0.2`
@@ -59,6 +60,7 @@
 - [Every Compat (Wood Good)](https://modrinth.com/project/every-compat) `1.21-2.11.62`
 - [FancyMenu](https://modrinth.com/project/fancymenu) `3.9.14-1.21.1-neoforge`
 - [Farmer's Delight](https://modrinth.com/project/farmers-delight) `1.21.1-1.3.4`
+- [Fast Noise](https://modrinth.com/project/zfastnoise) `1.0.13+1.21.1+neoforge`
 - [FerriteCore](https://modrinth.com/project/ferrite-core) `7.0.3-neoforge`
 - [Fintastic](https://modrinth.com/project/fintastic) `1.21.1-3.3`
 - [Fog](https://modrinth.com/project/fog) `1.11.0+1.21-neoforge`
@@ -88,7 +90,6 @@
 - [Lithium](https://modrinth.com/project/lithium) `mc1.21.1-0.15.4-neoforge`
 - [Load My F***ing Tags](https://modrinth.com/project/lmft) `1.1.1+1.21.9`
 - [Magnum Torch](https://modrinth.com/project/magnum-torch) `v21.1.1-1.21.1-NeoForge`
-- [Map Distance Fix](https://modrinth.com/project/map-distance-fix) `1.1.2+mc1.21-1.21.11`
 - [Masky Better Clocks](https://modrinth.com/project/masky-better-clocks) `1.0`
 - [Material Beacons](https://modrinth.com/project/material-beacons) `1.0.1+1.21.1`
 - [Menagerie Saturation](https://modrinth.com/project/menagerie-saturation) `1.0`
@@ -98,14 +99,13 @@
 - [Modded Gallery Compat](https://modrinth.com/project/gallery-portfolio-compat) `1.6`
 - [Modded Vintage](https://modrinth.com/project/modded-vintage) `0.2.1`
 - [ModernFix](https://modrinth.com/project/modernfix) `5.27.27+mc1.21.1`
-- [Monolithic Modernity](https://modrinth.com/project/monolithic-modernity) `1.0.2+mod`
 - [Moonlight Lib](https://modrinth.com/project/moonlight) `1.21.1-3.8.5`
 - [MossyLib](https://modrinth.com/project/mossylib) `1.6.0+1.21.1+neoforge`
 - [Mouse Tweaks](https://modrinth.com/project/mouse-tweaks) `1.21-2.26.1-neoforge`
 - [MRU](https://modrinth.com/project/mru) `1.0.41+1.21.1-neoforge`
 - [Naturalist](https://modrinth.com/project/naturalist) `2.0.7+1.21.1-neoforge`
 - [Nature's Delight](https://modrinth.com/project/natures-delight) `1.13.2-1.21.1`
-- [Nature's Spirit x Dye Depot](https://www.curseforge.com/projects/1823123)
+- [Nature's Spirit x Dye Depot](https://modrinth.com/project/nsxdd) `1.0.0`
 - [Nightosphere](https://modrinth.com/project/nightosphere) `3.2+mod`
 - [no f3](https://modrinth.com/project/no-f3) `4+mod`
 - [No Recipe Book Shift (NRBS)](https://modrinth.com/project/no-recipe-book-shift) `1.0.0`
@@ -121,9 +121,11 @@
 - [Portfolio](https://modrinth.com/project/portfolio) `1.6.0-neoforge`
 - [Pro Placer](https://modrinth.com/project/pro-placer) `v21.1.1-1.21.1-NeoForge`
 - [Quark](https://modrinth.com/project/quark) `4.1-487`
+- [quick pack](https://modrinth.com/project/quick-pack) `neoforge-1.5.2+1.21.1`
 - [Re-Locate](https://modrinth.com/project/relocate) `1.2.0`
 - [Recipes Library](https://modrinth.com/project/recipes-library) `1.21.1-4.0.2`
 - [Recreative](https://modrinth.com/project/recreative) `3.2.0+1.21.1-neoforge`
+- [Redirected](https://modrinth.com/project/redirected) `neoforge-1.21.1-1.0.0`
 - [Reliable Advancements](https://modrinth.com/project/reliable-advancements) `6.4.0+1.21.1-neoforge`
 - [Reliable EMI (REMI)](https://modrinth.com/project/reliable-emi) `4.9.0-1.21.1-neoforge`
 - [Reliable Recipes](https://modrinth.com/project/reliable-recipes) `3.9.0+1.21.1-neoforge`
@@ -131,13 +133,14 @@
 - [Reliable Replacer](https://modrinth.com/project/reliable-replacer) `1.9.1+1.21.1-neoforge`
 - [ReNether](https://modrinth.com/project/renether) `2.2`
 - [Resettable Trial Vaults & Spawners](https://modrinth.com/project/resettable-trial-vaults-spawners) `1.1.0`
+- [Resourceful Config](https://modrinth.com/project/resourceful-config) `3.0.11`
 - [Retro Vibes](https://modrinth.com/project/retro-vibes) `1.0.0`
 - [Rosen](https://modrinth.com/project/rosen) `1.1.0`
 - [ScalableLux](https://modrinth.com/project/scalablelux) `0.3.0-alpha.0.8+1.21.1`
 - [Scholar](https://modrinth.com/project/scholar) `1.2.11`
 - [Screenshot Gallery](https://modrinth.com/project/screenshot-gallery) `2.1+neoforge`
+- [Screenshot to Clipboard](https://modrinth.com/project/screenshot-to-clipboard) `1.0.10+neoforge`
 - [Selas](https://modrinth.com/project/selas) `0.1.3`
-- [Shadow Drop](https://modrinth.com/project/shadow-drop) `3.0.4+1.21.1-neoforge`
 - [Sinytra Connector](https://modrinth.com/project/connector) `2.0.0-beta.16+1.21.1`
 - [Slime Minibiome](https://modrinth.com/project/slime-minibiome) `1.21.1-1.1.0`
 - [Snow Under Trees](https://modrinth.com/project/snow-under-trees) `v1.7`
@@ -146,7 +149,9 @@
 - [Sodium](https://modrinth.com/project/sodium) `mc1.21.1-0.8.12-neoforge`
 - [Sodium Shadowy Path Blocks (SSPB)](https://modrinth.com/project/sodium-shadowy-path-blocks) `4.1.0-neoforge`
 - [Spawn](https://modrinth.com/project/spawn-mod) `4.0.8`
+- [Species](https://modrinth.com/project/species) `4.1`
 - [Spyglass Improvements](https://modrinth.com/project/spyglass-improvements) `1.5.7+mc1.21+neoforge`
+- [Structure Layout Optimizer](https://modrinth.com/project/structure-layout-optimizer) `1.0.13+1.21.1-neoforge`
 - [Structurify - Structure Control](https://modrinth.com/project/structurify) `neoforge-2.0.43+mc1.21.1`
 - [Supernova (Original Music Pack)](https://modrinth.com/project/supernova-ost) `1.7.2+`
 - [Supplementaries](https://modrinth.com/project/supplementaries) `1.21.1-3.9.9`
@@ -156,6 +161,7 @@
 - [The Beyond - Isleweaver Addon](https://modrinth.com/project/isleweaver) `0.0.3b-InDev`
 - [Thriving Blocks](https://modrinth.com/project/thriving-blocks) `1.0.5`
 - [Twohanded Engine](https://modrinth.com/project/twohanded-engine) `1.0.3`
+- [TxniLib](https://modrinth.com/project/txnilib) `neoforge-1.21.1-1.0.24`
 - [Useful Spyglass](https://modrinth.com/project/useful-spyglass) `1.0.2`
 - [Vanilla Backport](https://modrinth.com/project/vanillabackport) `1.2.2`
 - [Vanilla Backport Compat](https://modrinth.com/project/vb-compat) `2.3`

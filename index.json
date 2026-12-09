@@ -25,6 +25,10 @@
       "sha1": "ea6dcf586eee664f3fdacc81b529d108c63d3529"
     },
     {
+      "path": "content/mods/asphodel-api.json",
+      "sha1": "62962374ee0daad4341ed23cbd339febf61f8fc3"
+    },
+    {
       "path": "content/mods/audaki-cart-engine.json",
       "sha1": "027947856423e22aeec71058db65d2f716d3a085"
     },
@@ -45,12 +49,20 @@
       "sha1": "4f04ae500d8ee51de51ca4ab6933d54062f948b5"
     },
     {
+      "path": "content/mods/better-biome-blend.json",
+      "sha1": "225cf18da49a83a396e0fbd9f120dffc55e55949"
+    },
+    {
       "path": "content/mods/better-block-entities.json",
       "sha1": "26eb7751e0d55b361f3544687d4aa825589e12bb"
     },
     {
       "path": "content/mods/better-f1-reborn.json",
       "sha1": "7a2ee86a7123aba3004f3f61d7cc7482f1d068a6"
+    },
+    {
+      "path": "content/mods/better-modlist.json",
+      "sha1": "b54b3ed7c38b2495197d567b8d160d8b40f45ca6"
     },
     {
       "path": "content/mods/better-tridents.json",
@@ -82,7 +94,7 @@
     },
     {
       "path": "content/mods/cloth-config.json",
-      "sha1": "6c55b14e82ec966ee7c46b63cbf8914ff93a236e"
+      "sha1": "449d2c25386b9526ae390cebb31fa8f46cea99fe"
     },
     {
       "path": "content/mods/cloud-layers.json",
@@ -166,7 +178,7 @@
     },
     {
       "path": "content/mods/dye-depot.json",
-      "sha1": "75bdf33d096d9cd1e2f108437a0acaad5e836b7d"
+      "sha1": "3ad8d466ba36e57b9c285526d44179fc1788b689"
     },
     {
       "path": "content/mods/dye-the-world.json",
@@ -182,7 +194,7 @@
     },
     {
       "path": "content/mods/elytra-trims.json",
-      "sha1": "3c9d9e817227e62b8b91e4a0415f494315fcdcd1"
+      "sha1": "f46d723004ad3d7acafa2867b9f39a0a1c8df048"
     },
     {
       "path": "content/mods/emi-loot.json",
@@ -285,10 +297,6 @@
       "sha1": "f142c3437151a0a93cbe5208ebf7abee09fd2e6d"
     },
     {
-      "path": "content/mods/hybrid-beta.json",
-      "sha1": "d6b2ea2ec427b4279a277cc149950a5cdfce2354"
-    },
-    {
       "path": "content/mods/iframestweaker.json",
       "sha1": "5d7d9aa8ce0290e50751241805e1576db078eb02"
     },
@@ -377,10 +385,6 @@
       "sha1": "3fc9297628b6833297c7b8e2c4d1a0004b7fa148"
     },
     {
-      "path": "content/mods/map-distance-fix.json",
-      "sha1": "dcb57f1a34739e91388f049b66ae1d2c846f62de"
-    },
-    {
       "path": "content/mods/material-beacons.json",
       "sha1": "8e572344dee9ea90b9c13640da028e096368e65f"
     },
@@ -413,10 +417,6 @@
       "sha1": "a61e381a6c5652cb785d05f84612a09e2ab91e23"
     },
     {
-      "path": "content/mods/monolithic-modernity.json",
-      "sha1": "f3bb708316a970a7ddbf735ecd9bd2d88660a7c0"
-    },
-    {
       "path": "content/mods/moonlight.json",
       "sha1": "cc0f3190914b5101f403e5e9c044efad786a3175"
     },
@@ -441,10 +441,6 @@
       "sha1": "0d566c0afa43f618a18eaa0fbf80bc89b4f7a0a4"
     },
     {
-      "path": "content/mods/natures-spirit-x-dye-depot.json",
-      "sha1": "c549a23a0417068062a456dd4e008ad624c6a1c4"
-    },
-    {
       "path": "content/mods/new-linked-chests.json",
       "sha1": "5de11ed747acb1259facd65b8811724bb896c326"
     },
@@ -459,6 +455,10 @@
     {
       "path": "content/mods/no-recipe-book-shift.json",
       "sha1": "42a20ffbe6f7b8a233667fe4ac47d79fe96ab801"
+    },
+    {
+      "path": "content/mods/nsxdd.json",
+      "sha1": "8b26dfed9ae80639c8e2b47c58d66106d397edcd"
     },
     {
       "path": "content/mods/offgrid.json",
@@ -513,12 +513,20 @@
       "sha1": "d666818d259de12fe9aa2d258c7a6cafa41dd58d"
     },
     {
+      "path": "content/mods/quick-pack.json",
+      "sha1": "b8984f40b0d48d78b939069eb5b7d2e8ccdaf0fd"
+    },
+    {
       "path": "content/mods/recipes-library.json",
       "sha1": "5cad4e4721384e4ed344c8e09bb197707a99d78c"
     },
     {
       "path": "content/mods/recreative.json",
       "sha1": "45e0f8c7fae6762ed21adf5e053b561bae47a958"
+    },
+    {
+      "path": "content/mods/redirected.json",
+      "sha1": "ab5bac301f0c31503ef5a3d89270ae37e38a82e2"
     },
     {
       "path": "content/mods/reliable-advancements.json",
@@ -553,6 +561,10 @@
       "sha1": "9491ed682863341fd05aa7cc594009b138211fbd"
     },
     {
+      "path": "content/mods/resourceful-config.json",
+      "sha1": "1910b1ad7c0da3adb5175b38570508d2f9c571fc"
+    },
+    {
       "path": "content/mods/retro-vibes.json",
       "sha1": "a98f281ffee9125f39d02ec4341c478f86139ec7"
     },
@@ -573,12 +585,12 @@
       "sha1": "c717d4980d36d5ae50197c1f76a8abbf10a428b4"
     },
     {
-      "path": "content/mods/selas.json",
-      "sha1": "281bada9529f842532eda2a79d597a0f3a9c6456"
+      "path": "content/mods/screenshot-to-clipboard.json",
+      "sha1": "3b34218c76e55673c5852c1eb1a35bf5947ee9d6"
     },
     {
-      "path": "content/mods/shadow-drop.json",
-      "sha1": "b9d09795931a855038bb6a0416aa15eea1c97328"
+      "path": "content/mods/selas.json",
+      "sha1": "281bada9529f842532eda2a79d597a0f3a9c6456"
     },
     {
       "path": "content/mods/slime-minibiome.json",
@@ -609,8 +621,16 @@
       "sha1": "db291c96ca3bafedc32e20244f2a82f78a8a26a2"
     },
     {
+      "path": "content/mods/species.json",
+      "sha1": "dc7eebcc9e6729a43edd5554ed772d6277a8bad1"
+    },
+    {
       "path": "content/mods/spyglass-improvements.json",
       "sha1": "7908e473cbafbbffcc0f92e6cbceab7e730562fc"
+    },
+    {
+      "path": "content/mods/structure-layout-optimizer.json",
+      "sha1": "15dbcea3e7834841c3c65d0c63b87050ba9aeeee"
     },
     {
       "path": "content/mods/structurify.json",
@@ -657,6 +677,10 @@
       "sha1": "dec0e4fcdb2f138ee9e237aa519680fc4ad7fbb8"
     },
     {
+      "path": "content/mods/txnilib.json",
+      "sha1": "a3c37c484f93693de4e0a9951ea7cbd82f3a5f9b"
+    },
+    {
       "path": "content/mods/useful-spyglass.json",
       "sha1": "578519c63d4e5c87fff5930f011d96835c2eec0f"
     },
@@ -674,7 +698,7 @@
     },
     {
       "path": "content/mods/yacl.json",
-      "sha1": "9128cbbcd3042ddf0b9068839cf1dddd378a736e"
+      "sha1": "0739ac75f1f138187eb0f339010895261a663d44"
     },
     {
       "path": "content/mods/yungs-api.json",
@@ -685,12 +709,12 @@
       "sha1": "5ffd17f08b8e3756cb88582aafcc8f00baa09eec"
     },
     {
-      "path": "content/resourcepacks/2d-beds-x-dye-depot.json",
-      "sha1": "67d443576431dc30ab62d89a9c81ce79524c1ce1"
+      "path": "content/mods/zfastnoise.json",
+      "sha1": "757320931c822e7a1e38edb991436e7f96d9123a"
     },
     {
-      "path": "content/resourcepacks/cavegrammersuperpack.json",
-      "sha1": "42b161457a6589da4340736961020a9d016cda88"
+      "path": "content/resourcepacks/2d-beds-x-dye-depot.json",
+      "sha1": "67d443576431dc30ab62d89a9c81ce79524c1ce1"
     },
     {
       "path": "content/resourcepacks/gallery-portfolio-compat.json",
@@ -759,6 +783,10 @@
     {
       "path": "overrides/config/antique-atlas.toml",
       "sha1": "a83e276c60fa6037c0cb46e371a414a28204183b"
+    },
+    {
+      "path": "overrides/config/antismooth.json",
+      "sha1": "b536323235e004864a9bc0bb95b12f4140f47331"
     },
     {
       "path": "overrides/config/appleskin-client.toml",
@@ -942,7 +970,7 @@
     },
     {
       "path": "overrides/config/emi.css",
-      "sha1": "5ab679f91dbc6a120d720b3f6f8b0608ce781213"
+      "sha1": "95d0b87609bb3ba7c2a22dd105009afb8c9be6ab"
     },
     {
       "path": "overrides/config/emi_discovery.toml",
@@ -1014,11 +1042,11 @@
     },
     {
       "path": "overrides/config/fancymenu/customization/options_screen_layout.txt",
-      "sha1": "d90de193e9eb17614c1d779154c6166994732f74"
+      "sha1": "ea7b0c2bf1c266f0eb6ab5ac46301e103828c277"
     },
     {
       "path": "overrides/config/fancymenu/customization/pause_screen_layout.txt",
-      "sha1": "051b191b81ae385bbea9d623d3c6e6c2388cce49"
+      "sha1": "5e2bed90c4c9229ec8f4a9df15b51c1f9a5b672d"
     },
     {
       "path": "overrides/config/fancymenu/customization/skin_customization_screen_layout.txt",
@@ -1026,7 +1054,7 @@
     },
     {
       "path": "overrides/config/fancymenu/customization/title_screen_layout.txt",
-      "sha1": "4f8f0f347bd9c77921692ae53a8e8e184b9b4da2"
+      "sha1": "48590c4ecbd6b8d5049784878425d7ed2ab9d809"
     },
     {
       "path": "overrides/config/fancymenu/customization/title_screen_layout_1.txt",
@@ -1301,8 +1329,20 @@
       "sha1": "3b86963f98eb07d722602e55aee017ea51d9116e"
     },
     {
+      "path": "overrides/config/manual_labour.json",
+      "sha1": "f12f867e9c67732bbb46f83b3135a137550e2c4d"
+    },
+    {
       "path": "overrides/config/mapdistancefix.json",
       "sha1": "7948fe95488082c160e1e69e255e0a261f8a3e71"
+    },
+    {
+      "path": "overrides/config/mapstitch/client_config.toml",
+      "sha1": "8f2d73251875f10a9e59931c5cd8521adf20feb5"
+    },
+    {
+      "path": "overrides/config/mapstitch/config.toml",
+      "sha1": "2dc5a950a3ecaa177183c5884de936897c61cf78"
     },
     {
       "path": "overrides/config/mcqoy.toml",
@@ -1351,6 +1391,10 @@
     {
       "path": "overrides/config/mob-ai-tweaks/whitelists/seats_hostiles_can_escape.txt",
       "sha1": "9fd8db27c33d025433d2f77d8bc55e8c45132a1b"
+    },
+    {
+      "path": "overrides/config/mod_menu-client.toml",
+      "sha1": "efd44513dcbdda19418916beaa31dee1c9871240"
     },
     {
       "path": "overrides/config/modernfix-common.toml",
@@ -1858,7 +1902,7 @@
     },
     {
       "path": "overrides/config/paxi/datapacks/cascades/data/minecraft/worldgen/noise/temperature.json",
-      "sha1": "0b9f654b23136a3c52ef8b00e58fc4cc0ecda41a"
+      "sha1": "0fc8ed50c6666c1e58c057e047b89f6ba6e04d1f"
     },
     {
       "path": "overrides/config/paxi/datapacks/cascades/data/minecraft/worldgen/noise/temperature_large.json",
@@ -1866,7 +1910,7 @@
     },
     {
       "path": "overrides/config/paxi/datapacks/cascades/data/minecraft/worldgen/noise/vegetation.json",
-      "sha1": "a7ddbfcfae661e36609f2348b74a8dd8065e9d34"
+      "sha1": "385ae6b4d8442a6279efd4c1f172dd75452e35db"
     },
     {
       "path": "overrides/config/paxi/datapacks/cascades/data/minecraft/worldgen/noise/vegetation_large.json",
@@ -2325,6 +2369,70 @@
       "sha1": "02ccdbb81f862ec3ac24034dc4bf78d565cca1c3"
     },
     {
+      "path": "overrides/config/paxi/datapacks/hummus_external_datapack/data/dye_depot/recipe/amber_bed.json",
+      "sha1": "ddc11288e0891ce7c054aefa3605e405e435bd5a"
+    },
+    {
+      "path": "overrides/config/paxi/datapacks/hummus_external_datapack/data/dye_depot/recipe/aqua_bed.json",
+      "sha1": "8057c4e55b876f3b32320dcfbb4c5560b0039455"
+    },
+    {
+      "path": "overrides/config/paxi/datapacks/hummus_external_datapack/data/dye_depot/recipe/beige_bed.json",
+      "sha1": "5c0ed4b5378369f5f67a3ffb35c3e5aba572395f"
+    },
+    {
+      "path": "overrides/config/paxi/datapacks/hummus_external_datapack/data/dye_depot/recipe/coral_bed.json",
+      "sha1": "de1d96dbd5ce8dbb3191eb4c36f9af2cfa3f55c8"
+    },
+    {
+      "path": "overrides/config/paxi/datapacks/hummus_external_datapack/data/dye_depot/recipe/forest_bed.json",
+      "sha1": "8bef5b2a91bb5df8fef30ae4774b491b6ee60b02"
+    },
+    {
+      "path": "overrides/config/paxi/datapacks/hummus_external_datapack/data/dye_depot/recipe/ginger_bed.json",
+      "sha1": "f24afecd70e22406a28e87da99cc8b5fbabb2da6"
+    },
+    {
+      "path": "overrides/config/paxi/datapacks/hummus_external_datapack/data/dye_depot/recipe/indigo_bed.json",
+      "sha1": "a952248616a0e986431894d295c217eb08801347"
+    },
+    {
+      "path": "overrides/config/paxi/datapacks/hummus_external_datapack/data/dye_depot/recipe/maroon_bed.json",
+      "sha1": "9c1ee58d2bcac97efe66f75fed43b8c1b02c97fb"
+    },
+    {
+      "path": "overrides/config/paxi/datapacks/hummus_external_datapack/data/dye_depot/recipe/mint_bed.json",
+      "sha1": "bc8e6166ab8a8f0bba8302d611e0a136e0e531b9"
+    },
+    {
+      "path": "overrides/config/paxi/datapacks/hummus_external_datapack/data/dye_depot/recipe/navy_bed.json",
+      "sha1": "659c583104253a8b2b28e1292303aa0145b37f37"
+    },
+    {
+      "path": "overrides/config/paxi/datapacks/hummus_external_datapack/data/dye_depot/recipe/olive_bed.json",
+      "sha1": "7799b7850aeee27e5aca4d7bbc7cac9dfb7b4818"
+    },
+    {
+      "path": "overrides/config/paxi/datapacks/hummus_external_datapack/data/dye_depot/recipe/rose_bed.json",
+      "sha1": "eede5079bd04a39316e2a752ca56d72725814f58"
+    },
+    {
+      "path": "overrides/config/paxi/datapacks/hummus_external_datapack/data/dye_depot/recipe/slate_bed.json",
+      "sha1": "a75e3f1c641caf2a5671b39a4befcd810b17dac4"
+    },
+    {
+      "path": "overrides/config/paxi/datapacks/hummus_external_datapack/data/dye_depot/recipe/tan_bed.json",
+      "sha1": "2600d58cfeacaab95edb17e35569c1067cef4db8"
+    },
+    {
+      "path": "overrides/config/paxi/datapacks/hummus_external_datapack/data/dye_depot/recipe/teal_bed.json",
+      "sha1": "9f5e9e88fb590394d7084e5491a6cce11e448807"
+    },
+    {
+      "path": "overrides/config/paxi/datapacks/hummus_external_datapack/data/dye_depot/recipe/verdant_bed.json",
+      "sha1": "cc3071c6b83f93f8b5017c4b84e1a388843d7ef3"
+    },
+    {
       "path": "overrides/config/paxi/datapacks/hummus_external_datapack/data/farmersdelight/recipe/cooking_pot.json",
       "sha1": "59793fc02a7c20a2d37e1140675325803c8852be"
     },
@@ -2719,6 +2827,14 @@
     {
       "path": "overrides/config/paxi/datapacks/hummus_external_datapack/data/linkedchests/tags/item/personal_channel_providers.json",
       "sha1": "b221ec153f29e62c2cbf6a8c454ed35e266b870a"
+    },
+    {
+      "path": "overrides/config/paxi/datapacks/hummus_external_datapack/data/lithostitched/lithostitched/noise/region/offset.json",
+      "sha1": "7507b116913ae043212ec30e977638d047501e69"
+    },
+    {
+      "path": "overrides/config/paxi/datapacks/hummus_external_datapack/data/lithostitched/lithostitched/region/overworld.json",
+      "sha1": "1066be01a573543c51dfd4fae17414edf3b06d17"
     },
     {
       "path": "overrides/config/paxi/datapacks/hummus_external_datapack/data/magnumtorch/recipe/diamond_magnum_torch.json",
@@ -15285,12 +15401,2112 @@
       "sha1": "6aff9afed05022c305c8ef2a81a7bb8208144068"
     },
     {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/minecraft/textures/block/nether_wart_block/big/1.png",
+      "sha1": "fd12e71a06b1ccf3bde49a103ea1f5a9b1ff0c89"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/minecraft/textures/block/nether_wart_block/big/2.png",
+      "sha1": "692d090ba672c04198fb76014aebb63c63c8cda5"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/minecraft/textures/block/nether_wart_block/big/3.png",
+      "sha1": "f8bf1ef53baea17e801d2b7f26779abef2cbb53d"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/minecraft/textures/block/nether_wart_block/medium/1.png",
+      "sha1": "1fcc8a42149d0a6dcf2df5cbaa85bd30e406f741"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/minecraft/textures/block/nether_wart_block/medium/2.png",
+      "sha1": "7a1ef30947ee3e591b9ddf186a5a051e3aa410dd"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/minecraft/textures/block/nether_wart_block/medium/3.png",
+      "sha1": "2afd9eee81a1402438017256a1d46f316ba63fda"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/minecraft/textures/block/nether_wart_block/small/1.png",
+      "sha1": "fdf3ae0a1592f9ad2cc31798174a69e5d4367792"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/minecraft/textures/block/nether_wart_block/small/2.png",
+      "sha1": "4ca9b154d852d98c2d80e91c979a31498ebb938a"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/minecraft/textures/block/nether_wart_block/small/3.png",
+      "sha1": "7e1f5fd5cabd877dd7a0dd97e627a14946a21eb4"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/minecraft/textures/block/warped_fungus.png",
+      "sha1": "3ceacc951bd385de1162851afd47c20fe3135ffc"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/minecraft/textures/block/warped_fungus_e.png",
+      "sha1": "53f3a80a23e97f59443e51f0adc767f90bd04a16"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/minecraft/textures/block/warped_wart_block/big/1.png",
+      "sha1": "b07042ba1ef3e0562f933fd91095cc15caeff94f"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/minecraft/textures/block/warped_wart_block/big/2.png",
+      "sha1": "e149377d3361b272662a3049638addf5c9a5460f"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/minecraft/textures/block/warped_wart_block/big/3.png",
+      "sha1": "d4e97e919aae1fee3a3749e262c4effa9f5826fa"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/minecraft/textures/block/warped_wart_block/medium/1.png",
+      "sha1": "745b2fe9a2537c416d54dd15fc5b2505905e6a14"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/minecraft/textures/block/warped_wart_block/medium/2.png",
+      "sha1": "4654b55e20d5ae7345c84b680b1286e9969293ca"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/minecraft/textures/block/warped_wart_block/medium/3.png",
+      "sha1": "228b30a999dead6dd75d3bcb7cfa74a423f515e9"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/minecraft/textures/block/warped_wart_block/small/1.png",
+      "sha1": "86c97846c86ac02e5ccf660ec86d97f2133f4620"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/minecraft/textures/block/warped_wart_block/small/2.png",
+      "sha1": "11c9970c5aae748fccb5b7f66c9f6c3dfa40ba7c"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/minecraft/textures/block/warped_wart_block/small/3.png",
+      "sha1": "1af3beec6999a171b908e1e5cf60db615ed4ed1f"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/minecraft/textures/entity/blaze.png",
+      "sha1": "a38f2634e899c3a9622745d22f8bef269bbdaeb9"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/lang/en_us.json",
+      "sha1": "6b6719945dc26b012f0270cb878312712b1d6400"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/black_flake.json",
+      "sha1": "ee8c42431fdd5ac2221545c1dfb59b0d65c3ad62"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/black_flake_world.json",
+      "sha1": "e19cbc09340adb80eb4274e4e811d62630af551a"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/black_smoke.json",
+      "sha1": "3a8736eaefc6bcadee4b1224d50804999c5f8e72"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/blight_swirl_pop.json",
+      "sha1": "a408f342161a9677ecaa9d9ff3c906126ab5d873"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/blot_drop.json",
+      "sha1": "1a05dc1d9a71157c41fdbfb7449c99d17d451b4c"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/burn_droplet.json",
+      "sha1": "6b7272b6ae9705553d1bce4d7b2a845c744c6da6"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/burn_side.json",
+      "sha1": "21d58ce9eeb4b4d5294c58a0a6478a4394b896d0"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/candle_burst.json",
+      "sha1": "1038200d1ebe1fd505b0b1fd4693a43bca508e2a"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/cold_fog.json",
+      "sha1": "85fe7aec77e0a06d83c9f0151fd7f76fd6861837"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/colored_wisp.json",
+      "sha1": "b52d0af6f6c2e44d8c641e6f481542cce10fdc91"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/crimson_smog.json",
+      "sha1": "748dad3f0fd1f0c0eba73a3ed80c15e10e896908"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/dragon_fireball_trail.json",
+      "sha1": "547f21a05c7f161da96b2e0b84913b2a3ecc2c8c"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/drifting_soul.json",
+      "sha1": "27fd32d7ce3c6bea58eeaeca1c29c0869507f8c1"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/dripping_blood.json",
+      "sha1": "843710e4aae08e6dc849c923c265d7473a0a7528"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/dripping_ectoplasm.json",
+      "sha1": "c6420d4b8d3fdfb11f235ce0de5d5312f93fcb71"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/ecto_shard.json",
+      "sha1": "9062bd07ff85259ca2a1b741fa459d210a87efcc"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/ectoplasm_rays.json",
+      "sha1": "e1ab103fc7ece1a4a715dbd3df3969eb834c7cb9"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/ectoplasma.json",
+      "sha1": "fc864babc9004cb9306779f6b0fdcd6fb39573c6"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/ectorays.json",
+      "sha1": "40f2216321a4a153d2be61efe2c1fdbd08da0fe9"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/ectosplash.json",
+      "sha1": "ab6355c91fe7123b4c4970bec0c1b20ea0ce5f02"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/enigma_kernel.json",
+      "sha1": "c131a64681473a8dec4cac3ee0ce4ee9798caeb6"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/falling_nether_wart.json",
+      "sha1": "b97761b8091956816fa0393f08811f4fe3a2f886"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/falling_shroombright.json",
+      "sha1": "118b0a134c90a3aa72f970b0d8e6ba4646dbc141"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/falling_shroomlight.json",
+      "sha1": "75d9e1f98f6f4052869f3bb6adb8bf34166bc0eb"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/falling_shroomnight.json",
+      "sha1": "25110744171248eaad8d56e67e1e38673d08612d"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/falling_warped_wart.json",
+      "sha1": "88acbe35853b056cd668200ac7577f0d6b0713d0"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/fire_spark.json",
+      "sha1": "d58d59364ee5e5556bf272725348a7636adce111"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/fireball_trail.json",
+      "sha1": "acf89cdad451226f3698e346ff77d462ad4b8fdd"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/generic_glow.json",
+      "sha1": "8adb99eb61b85d7ba3b2ce0ff8d91004857547ea"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/glacier_effect.json",
+      "sha1": "ee8c42431fdd5ac2221545c1dfb59b0d65c3ad62"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/glowing_dot.json",
+      "sha1": "adc92aed1ece6ac4efbb0f52b5bdf1868aeb40e3"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/glowing_dot_coil.json",
+      "sha1": "adc92aed1ece6ac4efbb0f52b5bdf1868aeb40e3"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/gold_glimmer.json",
+      "sha1": "237edf5e9d19df366e517ff41bf14768cbe485d7"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/grasp_mist.json",
+      "sha1": "ed382d357de84b3134c24e344546d2183784e5e5"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/immunity_effect.json",
+      "sha1": "e19b4f4538fe81f219c305e080d868300e9631a8"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/jne_portal.json",
+      "sha1": "598d17b8a315ad73b9388440dfd150092cefd34f"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/large_burst.json",
+      "sha1": "474756bb784fe0f6c5bba92cfdf8115f48924bcb"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/lightspore.json",
+      "sha1": "397c9bec8679c2ac5cbbfe785c1e20d1670ad541"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/magma_cream.json",
+      "sha1": "234c21faa4bd4c1a3d02da98be6708a91095d8ff"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/nether_fog.json",
+      "sha1": "eb7031f8ebb4411645435f243a3d94534dfa536c"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/nightspore.json",
+      "sha1": "84cfbbdec80ccd12043ba489e1580e66907c2ba3"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/pellet_hit.json",
+      "sha1": "257220b2d46031a81da13416fd9b911178f9e8e8"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/portal_mist.json",
+      "sha1": "1d2b3dd1bdddfdfc62894eb6df019c63c526ae0e"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/possession.json",
+      "sha1": "f9809430d33e01eb6394d3826d7d664852391b81"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/pump_shotgun_flash.json",
+      "sha1": "99ae68c8b172962d989412fdfe03fdbe5b694168"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/red_explosion.json",
+      "sha1": "a3a50866dc1eacfc43c997acc61279c16489ad80"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/red_haze.json",
+      "sha1": "cadda0517ec5d77ffb34b9f570429de181035b23"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/red_smoke.json",
+      "sha1": "c216d2f8f740aa22c2b07fc5340ee80148a9a4e7"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/red_sparkle.json",
+      "sha1": "2c1dc48f11312ba5021c42c26189e4b230db4334"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/redstone_explosion.json",
+      "sha1": "da3a6783722217956a8ad4efcd9a45020173b40b"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/redstone_spark.json",
+      "sha1": "2f5dcdcf48ec94697262a0d80881a130eed7d509"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/redux_dust_blob.json",
+      "sha1": "598d17b8a315ad73b9388440dfd150092cefd34f"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/redux_dust_star.json",
+      "sha1": "7335eeae0ca9846513a8a4d15a530091e1329e9e"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/redux_poof.json",
+      "sha1": "598d17b8a315ad73b9388440dfd150092cefd34f"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/redux_poof_blob.json",
+      "sha1": "598d17b8a315ad73b9388440dfd150092cefd34f"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/redux_poof_star.json",
+      "sha1": "7335eeae0ca9846513a8a4d15a530091e1329e9e"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/rising_shroomnight.json",
+      "sha1": "7963aae3b097e1b63da151733f0291ee72764fa3"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/shale_swirl_pop.json",
+      "sha1": "00269f1008f61610559065c310d974da11aba0f7"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/shotgun_flash.json",
+      "sha1": "e966f22797221f63e88180646b9b1f6794aea6f7"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/shotgun_spark.json",
+      "sha1": "5cef14f499744d3d4f0eb172a084edd140aa2033"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/silver_glimmer.json",
+      "sha1": "8347fd56bd611a0fbf9c4637fad60e41c8ebf217"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/small_fireball_trail.json",
+      "sha1": "403910734ca81ce8b3e540171b86b5ecd7bcb5fa"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/small_soul_fire_flame.json",
+      "sha1": "ec40588cd63107df32d09713e0640384d2caffb1"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/soul_cloud.json",
+      "sha1": "c061f412f7b407d4fbbc32f0079142f04012ec2a"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/soul_ember.json",
+      "sha1": "ded8667e6305be04adcd1de9b41704383fd2f977"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/soul_magma.json",
+      "sha1": "8ace1b507283ee44d4308000441ff8e5dcd6864b"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/soul_swirl_pop.json",
+      "sha1": "6a0d05b199adf99e90aeae4ec9b6ddcb03c1b2d3"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/soulblight_smog.json",
+      "sha1": "b235ff76a409c988e70340c13593049c9ca1abdb"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/soulblight_spore.json",
+      "sha1": "8cb6f3514bfe24e046149cf8e8442f7ed5315b8f"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/sparkle.json",
+      "sha1": "48e381a05efeae0b46327d7710a93edd9ce1acb8"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/swirl_pop.json",
+      "sha1": "eb9ac575853e2227731c1a3513618f78b6a145da"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/tint_swirl_pop.json",
+      "sha1": "1e402a9237eee00cfed9fb19da8694f0aea51f43"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/trail_black_flake.json",
+      "sha1": "ee8c42431fdd5ac2221545c1dfb59b0d65c3ad62"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/treacherous_flame.json",
+      "sha1": "99fa82a972c88707345e9765f654616d89820c92"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/umbral_smog.json",
+      "sha1": "e8a675b0b6bacef25ae3a4a368b7e0b3539f8739"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/warped_smog.json",
+      "sha1": "c58e775008cdc156b64470b529a72fde709caae8"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/white_smoke.json",
+      "sha1": "681641f55bd0590faaf74341d8bb5330f623ee7c"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/will_o_wisp_impact.json",
+      "sha1": "d1deb93c1475c7f68c39041bfcd35af303dd0565"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/wind_trail.json",
+      "sha1": "fcf8c11b7f9fe24232e22dfe5a6a207c80a9d471"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/windy_ash.json",
+      "sha1": "bf82513e0f8d9b0afa736c9a36e34e42bb555d2b"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/wisp.json",
+      "sha1": "b52d0af6f6c2e44d8c641e6f481542cce10fdc91"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/block/ectoplasm_flow.png",
+      "sha1": "42814fa8408d2821f8ca3d0d7e05bb6f9e749f81"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/block/ectoplasm_flow.png.mcmeta",
+      "sha1": "86af93a1a4f3254df9e47f52bc9ce2abf83177b0"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/block/ectoplasm_overlay.png",
+      "sha1": "1b22a42eadf617b4a02bf0156473837007432689"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/block/ectoplasm_still.png",
+      "sha1": "af312120baadca0bab07eb0d55da7a98bfa741c7"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/block/ectoplasm_still.png.mcmeta",
+      "sha1": "82d0114568a9798d03c517a4f5b50bc8adec78b7"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/block/soul_magma.png",
+      "sha1": "57d6a6acb89f8e220b236e6bf347ad187f0fb44b"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/block/soul_magma.png.mcmeta",
+      "sha1": "ed787928790390a34b33c405fdc75ec37dd749ac"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/block/soul_magma_1.png",
+      "sha1": "77b99881cd9f60cae10f0de8362c5d31b44bbde3"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/block/soul_magma_blend.png",
+      "sha1": "6891469b43ebd3925871f126da248576577d05f4"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/block/soul_magma_blend.png.mcmeta",
+      "sha1": "fc887c027893858af5e725d045e692f58f1b1391"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/block/soul_magma_glow.png",
+      "sha1": "a6860dff31f552e47e4ce6158e68d2b669159f86"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/block/soul_magma_glow.png.mcmeta",
+      "sha1": "fc887c027893858af5e725d045e692f58f1b1391"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/apparition.png",
+      "sha1": "e8cb1f34e94d418f0a7f3c70a0ce623cc438ea8d"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/apparition_glow.png",
+      "sha1": "4cc38b2c3735fb4ad5787878def672fd22914589"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/banshee.png",
+      "sha1": "5d19ab3bf8675ccffebf69f9c3d7d45f55aa9f0d"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/banshee_colored.png",
+      "sha1": "5376750041299d698a0eee9cc6ba19dc0c882e97"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/banshee_glow.png",
+      "sha1": "5af4d4a2244f452e99ef75a596618fea8556f99d"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/blaze/dim.png",
+      "sha1": "5a4be814f84992a21e56ff7a377911a067da44e6"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/blaze/dull.png",
+      "sha1": "82aea4991513f17691f6366c13197be76de34685"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/blaze/fading.png",
+      "sha1": "28faded40f176584cc37bf060c5b9988b706027a"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/blaze/lit.png",
+      "sha1": "b65bac321eb76294eca2d4cf77e3b568f9ca0460"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/carcass/banksy.png",
+      "sha1": "d4f511ced897961874b9bdd0b56ec537094fe17d"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/carcass/blankshee.png",
+      "sha1": "54b4022534cedc68133c5c965abe413e2940f4f5"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/carcass/carcass.png",
+      "sha1": "c8fe63ce9a0d771db03bea3ef748e20e867b1b9f"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/carcass/carcass_glow.png",
+      "sha1": "653184073650abdad5c6bd45ae1cd7fb14d4e270"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/carcass/carcass_reanimated.png",
+      "sha1": "c4f7fbf86e6492d62121cb95035f8de4656fd644"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/carcass/skeleton_villager.png",
+      "sha1": "ab478e529be2681f911505c8e6623ebf5bd35da6"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/decorated_pot/botanical_pottery_pattern.png",
+      "sha1": "dfbf48a46643e0b2ac7a689d127777060d3fc433"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/decorated_pot/deception_pottery_pattern.png",
+      "sha1": "d94aa0b386e0d98fd3bfbe7cfcc4bf6810a64c29"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/decorated_pot/eldritch_pottery_pattern.png",
+      "sha1": "2bb13e93f02f7e91bc2ff9fcbe314b95d0fc1314"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/decorated_pot/firearm_pottery_pattern.png",
+      "sha1": "36e10fc3fa5036cc0d7eb0a240ad5b73177503ac"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/decorated_pot/marionette_pottery_pattern.png",
+      "sha1": "9ca16f4efd777a68a2b5292a03e5625a8307ce2e"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/decorated_pot/sealed_pottery_pattern.png",
+      "sha1": "a4f9a1d074583816c7d7750e6f21f94dafc59055"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/decorated_pot/spectre_pottery_pattern.png",
+      "sha1": "01f553f6761bc82ecbd2dbe9329b7c848d354b36"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/dragon_fireball.png",
+      "sha1": "2ad0481039dd6bc9b66310b348d285d5d6803c7d"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/ecto_slab/ecto_slab_1.png",
+      "sha1": "74d25896edfb3c2b8c30c82f63045ffde26797c4"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/ecto_slab/ecto_slab_2.png",
+      "sha1": "14ef548bf93bafa113207c563b32259c34acd6c3"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/ecto_slab/ecto_slab_3.png",
+      "sha1": "c403ee4eb992091e4d2bab1cc7be075e5ecc41e3"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/ecto_slab/ecto_slab_4.png",
+      "sha1": "02e028d5a5ce7b79c940ed25714a5f0144794f47"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/fireball.png",
+      "sha1": "84a251c4d7eb31ad78e90522c028d378f11bedde"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/ghast_fireball.png",
+      "sha1": "07ef64214f3e486cdcf241bb19e94aa6edacb594"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/jackhammer_fist/active.png",
+      "sha1": "510e45300dd3d17f82d2de1c8d155ee695accc14"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/jackhammer_fist/normal.png",
+      "sha1": "312235da5729e26b2e45a36f5dfd947f5d73023e"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/lighthouse_block/light_blue.png",
+      "sha1": "d52becba4fc5c5f52881a4cc82e2fb61a8d1a2eb"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/lighthouse_block/light_blue_light.png",
+      "sha1": "9711148563a041c362fd042eca52de1208d8aa27"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/magma_cube/magmacube_1.png",
+      "sha1": "1340d1df19638904c5cfc33fadcbb1b9490cb3b6"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/magma_cube/magmacube_2.png",
+      "sha1": "c0ba2c2b415989310effd07ee25f60f8f5e86b07"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/magma_cube/magmacube_3.png",
+      "sha1": "cf02beae4305ef3370fc4c27464a6d267c305454"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/magma_cube/magmacube_4.png",
+      "sha1": "fb2d729dd723d5f5e1605a518d4759579b244a43"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/mist_charge.png",
+      "sha1": "58966298224e49945b17e05f4e56c770f5341770"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/piglin_brute.png",
+      "sha1": "47af35369292bc0eacf8159273d6cc7462c4b576"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/projectiles/black_icicle.png",
+      "sha1": "71107bc33004bb5938495f92521809d11baf20ac"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/projectiles/blood_drop.png",
+      "sha1": "8b97cdf7305accab0c56aaf0b4bd83fb120030bb"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/projectiles/phasmo_arrow.png",
+      "sha1": "cf16aceba69b36658577b1b78cc62b5cbe9efc6f"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/projectiles/soul_bullet.png",
+      "sha1": "547db956cf2821ac04ecedad87c4e608b23826dc"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/pump_charge_shotgun/pumps_0.png",
+      "sha1": "029a849294ab700a8682af5d7a04e378e98a8d3a"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/pump_charge_shotgun/pumps_1.png",
+      "sha1": "6a815d0786569cd42808f0f01d59115ae067628b"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/pump_charge_shotgun/pumps_2.png",
+      "sha1": "1937593f4a508a6f1fd580b5b1b7a9cf38072969"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/pump_charge_shotgun/pumps_3.png",
+      "sha1": "74742df8908baf43ca4619465daa9ec00c3df766"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/pump_charge_shotgun/pumps_4.png",
+      "sha1": "6584699ae2330e61ac5631f9934a24c78283c651"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/shotgun_fist/normal.png",
+      "sha1": "b37cb395022239e44a869332a917503a1bffa522"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/signs/claret.png",
+      "sha1": "f10c6a0d3c147ed9405e8a5278e359fccbf5eccc"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/signs/hanging/claret.png",
+      "sha1": "07b349ca1109a7b867da6fa0470bc2f3c0e74183"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/signs/hanging/smokestalk.png",
+      "sha1": "e56f8fbd8aaab4801625103079a7622259a1b98c"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/signs/smokestalk.png",
+      "sha1": "d05e13ac7dac830fffec4c943a9b3ee656b26b86"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/skeleton/black_stray.png",
+      "sha1": "8a8fb7ea9a5b9fae698f6731b4e50c3acf2edc9e"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/skeleton/black_stray_overlay.png",
+      "sha1": "4897ffe5d49fd07e80c9ef0755491c365c905f6a"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/stampede/patrick.png",
+      "sha1": "feebfb2b16fd89c01bde5f4dbfc4266fbad47970"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/stampede/stampede.png",
+      "sha1": "60eedcfc3ebe364af775bcd7faf01620405bb716"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/stampede/stampede_glow.png",
+      "sha1": "a4235b8a3295423badc0536769c21ad5539d865c"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/stampede/stampede_saddle.png",
+      "sha1": "6ea5267c9b876378a75dfc05cf4170d26692191d"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/vessel.png",
+      "sha1": "ad38313c556c04f5f2b24f794e11fc333e144dc6"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/vessel_glow.png",
+      "sha1": "ad55eb49a90fa86f13d790cd0d90f852eb0dd142"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/warphopper.png",
+      "sha1": "fa3ff3d36b308f2c47fb3ca8922afb6eea96a174"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/wisp.png",
+      "sha1": "e233c5275c5413ca70acf2752d26aa6528a326d6"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/wisp_glow.png",
+      "sha1": "8fc0af81070a14b351a97f7d734dae0a9b2dbeee"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/pack.mcmeta",
+      "sha1": "fedd9040b9c7d18c342b4d00bb3d83f59486ff9a"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/pack.png",
+      "sha1": "9cab3353d1e3f07d77b7ce2601f65e1fa47c8bbd"
+    },
+    {
       "path": "overrides/config/paxi/resourcepacks/Patch's Snow Layers v1.1.zip",
       "sha1": "fbfa1932ae2de666d057b966acb0d95a2333b9b5"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Realistic Clocks.zip",
       "sha1": "694a3629477fb3a0425206883481f84547de3e31"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/amendments/textures/block/music_discs/species/music_disk_spawner.png",
+      "sha1": "f72284e36d5a63833c6ec3bb1f4a8ccbed9cdad0"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/alphacene_grass.png",
+      "sha1": "4d17b84667cf46c8d736bb9d4449fa5e45f57a3e"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/alphacene_grass_block.png",
+      "sha1": "f73f2dc9ff388609ab1a057e18f400ae475acefa"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/alphacene_grass_block_snowy.png",
+      "sha1": "23a71b6377eb4919e55a7e4659341b710ae45557"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/alphacene_grass_block_top.png",
+      "sha1": "6fcb94928e0b19f1ffc9a9badbd3b3910a0c5fa8"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/alphacene_moss_block.png",
+      "sha1": "3c228953ea3b3d25108d0f53d0c6131144b3a04d"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/alphacene_mushroom.png",
+      "sha1": "94546c73957d9a4b5fc1eb69ae4a4fc8dcf486e1"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/alphacene_mushroom_block.png",
+      "sha1": "6ea9aff9b8b59db9b21aa22012c5a52a42759dc4"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/alphacene_mushroom_growth.png",
+      "sha1": "abde992d2ac882a03a77d9ad8fd6a80163d41102"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/alphacene_tall_grass_bottom.png",
+      "sha1": "26c11cd009b79427ac2290ddb6e65cb261d7ae7b"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/alphacene_tall_grass_top.png",
+      "sha1": "31d87907d9630d379b56688cbbc504c0168c985c"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/birt_nest_birt.png",
+      "sha1": "7b38b894348278f3f1c6a66fb9a0e36aadd89403"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/birt_nest_bottom_inside.png",
+      "sha1": "a3779e4549c0d0d94cae9224019fbeedee9642e7"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/birt_nest_front.png",
+      "sha1": "215e6d43db0f23895355a56e12bbdeb6e8240183"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/birt_nest_front_inside.png",
+      "sha1": "5370bff8dc817da3c8bf26164fbdc2838d7f620b"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/birt_nest_side_inside.png",
+      "sha1": "81b84bf156b0a8d6ea3a68d5ad95c405684b4c96"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/birt_nest_top_inside.png",
+      "sha1": "711fbef4e84f843ed909c1a653a8a984a9214b70"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/birtday_cake.png",
+      "sha1": "30ef997f74e871bbd2fcd5af4bd4863de4aac2ca"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/birtday_cake_frosting.png",
+      "sha1": "7d8df8afacfede7a376fa42278c3c9e938bfd049"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/birtday_cake_inside.png",
+      "sha1": "fd655b3e8dbd20c766861225f5a336b151d40098"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/bone_spike_down.png",
+      "sha1": "fcea580bdd4d67df96df0f760c821c35445271c6"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/bone_spike_down_base.png",
+      "sha1": "d32c546d867116e702ddebb37ad8514c8f59737f"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/bone_spike_down_tip.png",
+      "sha1": "8111dfefeee51ee6508d6120e724b668f8c00738"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/bone_spike_up.png",
+      "sha1": "ed07408ddb3187f5bc9f6e094963be5b7e07cc02"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/bone_spike_up_base.png",
+      "sha1": "b8a0c89d7bc0f3ee594b0e8ef95309b4b7227a97"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/bone_spike_up_tip.png",
+      "sha1": "e5ddd75aa2bee891c8209d1b3f88687b6d8c9f6b"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/bone_vertebra.png",
+      "sha1": "f4be48afeb43fc4455e24b6eed222b421eb43eed"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/bone_vertebra_top.png",
+      "sha1": "b8f32bd1381aa4aa02242fd45a5aa02a058eef11"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/chaindelier_bottom.png",
+      "sha1": "9a132a09944213e3c400f346714a8b48ab58de75"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/chaindelier_side.png",
+      "sha1": "d84825ed12afd6301db445faf489347b3841c0f3"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/chaindelier_top.png",
+      "sha1": "f17c04767dce860a7dac7ded6a588e23e3c8eea8"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/cranktrap.png",
+      "sha1": "575123c2618b0cdcc4c0301fc39e39ddd51eb687"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/cranktrap_closed.png",
+      "sha1": "0c1909598baedf4df2511f3529bee559c6043a9e"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/cranktrap_particle.png",
+      "sha1": "3f8b39d1993d5802cdedc078ee5faa619571f08f"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/cruncher_egg.png",
+      "sha1": "f78b51629453c94a2a8e0ba1e9b05de41e05f797"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/cruncher_egg_hatched.png",
+      "sha1": "1a206500a129ab533909133b28eeade265050f4f"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/cruncher_egg_particle.png",
+      "sha1": "c6088687181c2519b85344164bb087c8079261df"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/cruncher_pellet.png",
+      "sha1": "c09848141edeffdb661b7ab52e1f98d4ffc32858"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/cruncher_pellet_bottom.png",
+      "sha1": "a744b6a6970294d61e2ea08fceb1e154f7f2f19e"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/cruncher_pellet_side.png",
+      "sha1": "1e5d51a340fdbcf8bd6c35207d4af934db8ce9cd"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/frozen_hair.png",
+      "sha1": "ba42a40412d56ed23655cc1852c2b183f9e3a963"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/frozen_meat.png",
+      "sha1": "1224c82288946cf5d200c6d1e83084349feade2c"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/frozen_meat_top.png",
+      "sha1": "0866abd0fcb0eda3974fd557bb78521cd38b46d5"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/ichor.png",
+      "sha1": "44c115084f01a913bf8761629aae7b07581e3b98"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/kinetic_core.png",
+      "sha1": "28474ea456f4a6e2f52728ceb7d27b800f6fd756"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/petrified_egg.png",
+      "sha1": "fd7fe0391c5563ca82f8661aef921a1cb99e04a2"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/petrified_egg_cracked.png",
+      "sha1": "02a32bcb2cfb7d0a853b72bce5d455bd67903c3b"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/petrified_egg_cracked_heated.png",
+      "sha1": "15ee5a932034eaf0f6ba04d613c7f33c85050020"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/petrified_egg_heated_particle.png",
+      "sha1": "2a906149cb064a0fdaa2e42e83f93de57bbd24a5"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/petrified_egg_particle.png",
+      "sha1": "ed7eb6ef949a89e432a8aada314e4b56b2c701c0"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/potted_trooper.png",
+      "sha1": "921d0b85b4897a8d5aba9d0cd4eaa42a80c5689e"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/red_suspicious_sand_0.png",
+      "sha1": "fe672246ad747beb33589f3c71990abbe8a5c46d"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/red_suspicious_sand_1.png",
+      "sha1": "811e74bfd58e06d4649c08e6eaf924a42bfbe77f"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/red_suspicious_sand_2.png",
+      "sha1": "fc12899aa9f87fa018426a853153b2523cfc38b8"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/red_suspicious_sand_3.png",
+      "sha1": "7fcde93bf379be09685d66784c819594391ba17c"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/speclight_glow.png",
+      "sha1": "6be2a7c3ba31bd285254be9c0c5567be2fa19018"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/speclight_off.png",
+      "sha1": "560487973b33cde837209f45b7aab1521fd78f12"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/speclight_on.png",
+      "sha1": "86d7db1bd01f5efe7a1c547c3c72861bf583c819"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/spectralibur_glow.png",
+      "sha1": "d5130dd2f0698b7d513136bef9150ed41db8fcd8"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/spectralibur_particle.png",
+      "sha1": "415dd44f5e54f3f730c8998ee19f404c4510bde0"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/spectralibur_pedestal.png",
+      "sha1": "b34e854f71196eb354fcd40ad1ffcd6b125445b7"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/spectralibur_pedestal_active.png",
+      "sha1": "08dcfeb8f8ff2671f127d6184aee9fd2593d1d77"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/spectralibur_pedestal_active.png.mcmeta",
+      "sha1": "40bdfa7de1b11856b726fa4091eb9ec3deb9805e"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/spectralibur_pedestal_powered.png",
+      "sha1": "bfb0e3a450c750eca1be566dccfa6233f0329fc4"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/spectralibur_pedestal_powered.png.mcmeta",
+      "sha1": "40bdfa7de1b11856b726fa4091eb9ec3deb9805e"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/spectre_glow_base.png",
+      "sha1": "bb8e519d68080c50679892a53e04a21d0b284082"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/springling_egg.png",
+      "sha1": "848b6b0e02e31a35c962cfefad8fbfb6f56dee8f"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/springling_egg_cracked0.png",
+      "sha1": "97fb565d187fcc869002e57159d6150a5ab0d9d0"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/springling_egg_cracked1.png",
+      "sha1": "4aefc2a63f76f92fd80a9df9cd0243607f80a301"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/springling_egg_particle.png",
+      "sha1": "c018d79f3290f1208a8bae8c92cafefd49776e0e"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/trooper_stage0.png",
+      "sha1": "da216666b97a944a50e6104955f6703c59f33d7d"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/trooper_stage1.png",
+      "sha1": "7f4437d78ca41427935beb264cd15adedf8d7c82"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/trooper_stage2.png",
+      "sha1": "9c0ba951e0b1ceee434a2639458ab523c08f18d3"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/wraptor_egg_0.png",
+      "sha1": "bfd0ca632bf88d528a14d81e552d1b85f24cd5ad"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/wraptor_egg_1.png",
+      "sha1": "7f257b5db170c38aa8185fcbb92336b3e2563de1"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/wraptor_egg_2.png",
+      "sha1": "4c14880b4d505f4be77d1dc0859ebb5b79c0b774"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/banner/villager.png",
+      "sha1": "ccf9f31cea5efa388ca3519dd39ffd70789d3721"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/bewereager/bewereager.png",
+      "sha1": "7a722bb0f572c167958327145ba800fb1bdd4e84"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/bewereager/bewereager_collar.png",
+      "sha1": "24ffc098392fefe900449fcc40208a0960047609"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/bewereager/bewereager_fur.png",
+      "sha1": "1fd2b4c6b9add6d0917846d4c0c538a77e292f69"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/bewereager/bewereager_splitting.png",
+      "sha1": "f6a49c989b82896eabd06e4fe834a5a6ef4fdd98"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/bewereager/bewereager_tame.png",
+      "sha1": "887f4779339c1c823397f7eb18df87628ccb38e4"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/bewereager/bewereager_tame_fur.png",
+      "sha1": "1fd2b4c6b9add6d0917846d4c0c538a77e292f69"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/bewereager/bewereager_wolf.png",
+      "sha1": "eab9e7f4371e8b5fd4e30919d5262666fa4261a4"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/birt/birt.png",
+      "sha1": "29008e0216055b4550f286781348973d15ef81f5"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/birt/birt_communicating.png",
+      "sha1": "5c7e2ee383a5ed4b8208296cdeca5ad13ba0e2b2"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/capes/bornulhu.png",
+      "sha1": "88d622a13f56f1d1b45daf4bab0914c741f6ca7d"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/capes/contributor.png",
+      "sha1": "2f177f648b821765d67f928f36dc9eaf2aa5f145"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/capes/floofhips.png",
+      "sha1": "eddbcaf808439e75326edbff7c64bebecd6a6c47"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/capes/guest_artist.png",
+      "sha1": "a3c3ec8d818184ce5d2f8accbf8a829e5eaf1948"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/capes/ninni.png",
+      "sha1": "accbdccca3e48aeb4696a85325883cab37d4e238"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/capes/noonyeyz.png",
+      "sha1": "f43fe8780f74fcd23d2b99eb82076173a1210dcc"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/cruncher/cruncher.png",
+      "sha1": "9e81b466a7edb2bbfddb7d6ef8803e5212512742"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/deepfish/deepfish.png",
+      "sha1": "159d611ff384f611fd8b137091af95113dd3df76"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/deepfish/deepfish_glow.png",
+      "sha1": "0dfa4033812b36d6ce8651a81ac9b2ebcd782f5d"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/ghoul/ghoul.png",
+      "sha1": "1e017de305c72a1275769844ff70ab9798c82631"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/goober/goober.png",
+      "sha1": "5bb6818167361e91a66f26dd92286a7b6de39ac7"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/goober/goober_goo.png",
+      "sha1": "aaab292bf88a5aca1ce1b8e182468a493dbc602d"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/goober/goober_tired.png",
+      "sha1": "6c966d206339f898728020f9e83fd043f9459d10"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/goober/goober_tired_vintage.png",
+      "sha1": "1f643355a5f7820a3dbe7c2f9509f104209280cc"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/goober/goober_vintage.png",
+      "sha1": "2673fa7396295b519e80b9bf2a10d0718dd16808"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/hanger/cliff_hanger.png",
+      "sha1": "4b988d3bfebfe1eec6c5fce64c5586f9340b28d7"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/hanger/coil/coil.png",
+      "sha1": "d8ca712b204693161e56a1f056823beb47be7939"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/hanger/coil/coil_knot.png",
+      "sha1": "d0e631c38f26a231295633419a99d78d51bbbaef"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/hanger/coil/coil_rope.png",
+      "sha1": "47290a5a93e53640203d2ea8b62f048485654876"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/hanger/coil/coil_tongue.png",
+      "sha1": "46ec8f45002dcf1c56d18773e4f1017c9734f366"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/hanger/drip_hanger.png",
+      "sha1": "119afebe21ad79aacf64a2b5964dc9708126e145"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/hanger/fang_hanger.png",
+      "sha1": "6089819b0dd2a9369c05c404b1fea9fd358cb9d7"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/hanger/hook/harpoon_hook.png",
+      "sha1": "9f1cb9c2be62e855607ff90f041d44fc4c6370bf"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/hanger/leaf_hanger.png",
+      "sha1": "0b9c317100c6784954d9be8fb593cf3d69d4d337"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/breaking_overlay/0.png",
+      "sha1": "7698d3a171775c48d7bc0d490d9cda5de25ee1de"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/breaking_overlay/1.png",
+      "sha1": "248832437221085266e23565083434da4a160f30"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/breaking_overlay/2.png",
+      "sha1": "5b23cbe282af2eb0ed72822f25cdd86d0ec7e763"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/limpet.png",
+      "sha1": "b9e80d3aff3d13f78f4b5f00549df5d346abd089"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/limpet_gary.png",
+      "sha1": "37663927b294a9776f04d08cd538d41a0ddbf453"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/minerals/amethyst.png",
+      "sha1": "74b234a0af9d698a6a778944d3fa00ea31bbf0f8"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/minerals/amethyst_gary.png",
+      "sha1": "10d485f20916724122f53310002d663f5104731d"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/minerals/coal.png",
+      "sha1": "7279eb5b16003e0eb33c2af95cd42bfb9c346bef"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/minerals/coal_gary.png",
+      "sha1": "ad4bcaa8531472c01c144eb6deb786481bef1a65"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/minerals/diamond.png",
+      "sha1": "2f40a9bcc97df8178f8b6e2c2d8cd3992093f7f4"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/minerals/diamond_gary.png",
+      "sha1": "e9e4e7917c561a6a5c1c6ecaac2be5770555e053"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/minerals/emerald.png",
+      "sha1": "2e1b81ee4131a00aab9b709e1b7a166ecbed3794"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/minerals/emerald_gary.png",
+      "sha1": "14a13e68a00f19c3faacee9fb434b38c65e5bdeb"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/minerals/lapis.png",
+      "sha1": "ca7f7fb9de9b9c0e4b03c0405301833cfdcb0026"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/minerals/lapis_gary.png",
+      "sha1": "8c4848c75870e35275e154bb5043034bfcbcbe33"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/ores/amethyst.png",
+      "sha1": "74b234a0af9d698a6a778944d3fa00ea31bbf0f8"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/ores/amethyst_gary.png",
+      "sha1": "10d485f20916724122f53310002d663f5104731d"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/ores/coal.png",
+      "sha1": "7279eb5b16003e0eb33c2af95cd42bfb9c346bef"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/ores/coal_gary.png",
+      "sha1": "ad4bcaa8531472c01c144eb6deb786481bef1a65"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/ores/diamond.png",
+      "sha1": "2f40a9bcc97df8178f8b6e2c2d8cd3992093f7f4"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/ores/diamond_gary.png",
+      "sha1": "a0e7fa035f6dd8f028d806659de31627e5a61c3b"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/ores/emerald.png",
+      "sha1": "2e1b81ee4131a00aab9b709e1b7a166ecbed3794"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/ores/emerald_gary.png",
+      "sha1": "14a13e68a00f19c3faacee9fb434b38c65e5bdeb"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/ores/lapis.png",
+      "sha1": "ca7f7fb9de9b9c0e4b03c0405301833cfdcb0026"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/ores/lapis_gary.png",
+      "sha1": "8c4848c75870e35275e154bb5043034bfcbcbe33"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/ores/shell.png",
+      "sha1": "cae463bad205ea672282ae91d3301f07bd74b3a0"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/ores/shell_gary.png",
+      "sha1": "cc28915bfe1f49408f0b5851265a38ba3ac3fd35"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/ores/spinel.png",
+      "sha1": "84e92899411137094579054d723a342e0b15543a"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/ores/spinel_gary.png",
+      "sha1": "9c343aa0674668e07691b267107a8178515e9ef8"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/ores/uranium.png",
+      "sha1": "b72762e006a289d4224f89e0538c8fe8f8197e9e"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/limpet/ores/uranium_gary.png",
+      "sha1": "c9807a2b0142e26e152fe4866a3a673cbbd0c353"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/mammutilation/mammutilation.png",
+      "sha1": "08e605816676b0bae7a76c77cbfcff62234d4397"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/quake/deflector_dummy/deflector_dummy.png",
+      "sha1": "78e567cde23c55a4c947661e4342756797a8d3d7"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/quake/deflector_dummy/deflector_dummy_charged.png",
+      "sha1": "c062414b9063d4b788db5dd65783ca968487b840"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/quake/deflector_dummy/deflector_dummy_charging.png",
+      "sha1": "de0eb149e322fd558c50e6a7e7a197bc4faa8c2d"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/quake/quake.png",
+      "sha1": "0221ee06f7d1615e279197d85118965319df387a"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/quake/quake_charged.png",
+      "sha1": "5deddfb0142ccc31a4f1d6a333247355101ad75d"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/quake/quake_charging.png",
+      "sha1": "980542254bd3284eaf92432c86eaf71636e08c08"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/quake/ricoshield/ricoshield.png",
+      "sha1": "ac6ac68c38fb300421fe855e9b497a8bd3956390"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/quake/ricoshield/ricoshield_charged.png",
+      "sha1": "9f243642c17c7fe0f191a8c4464357abcfd17248"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/quake/ricoshield/ricoshield_charging.png",
+      "sha1": "3cfddbc4862b1e784d617a7b50bbc693e52a4685"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/shield/villager.png",
+      "sha1": "e46c46fd7108d82b7db3339bce28f3519fea962f"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/spectre/hulking/spectre_metal.png",
+      "sha1": "3af7cb3184124b62d22008e5057fcdc626ea2851"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/spectre/hulking/spectre_spirit.png",
+      "sha1": "5fb596f78f054aa7ecab3542375073430b4aeef5"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/spectre/hulking/spectre_spirit_tamed.png",
+      "sha1": "c083c51f0ec6ee85a14d343f6ce83fa5fe5f64bc"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/spectre/hulking/spectre_spirit_wiggle.png",
+      "sha1": "8dc45ebdeb4740ab972e44c64ae093af3360349c"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/spectre/jousting/spectre_metal.png",
+      "sha1": "ea562a8bcd77216da4c2f75eaa890bf3b4d24a3f"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/spectre/jousting/spectre_spirit.png",
+      "sha1": "a3d7123defaa6ce28ee4f6b6b386a1f999d92717"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/spectre/jousting/spectre_spirit_tamed.png",
+      "sha1": "a3d7123defaa6ce28ee4f6b6b386a1f999d92717"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/spectre/jousting/spectre_spirit_wiggle.png",
+      "sha1": "acc4fb6a24577debeee6f74c4ac0c2bc2a489fc0"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/spectre/spectre_metal.png",
+      "sha1": "bb52f9186fd89ceaf5b897487225a75a59621f0e"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/spectre/spectre_spirit.png",
+      "sha1": "7bdc13bcdf983294ff58d0472ab36cc3edb78f3c"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/spectre/spectre_spirit_tamed.png",
+      "sha1": "c6575dddd9f6091cc83f0b5b11bff579b8ed8ab2"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/spectre/spectre_spirit_wiggle.png",
+      "sha1": "3903036d9619fea4b05be2031609634b2d84819b"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/springling/springling.png",
+      "sha1": "7af9090b153b08ee49e1fa67aca1efe135a57ea1"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/springling/springling_neck.png",
+      "sha1": "e8ed54da25678dcd7457746a28ceb388eda492ac"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/springling/springling_neck_piston.png",
+      "sha1": "dbe05b89972527d3ccde6f922275ba4f1214f510"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/springling/springling_piston.png",
+      "sha1": "cc512738e75b82b7d1c561a9ccea08ba564941a4"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/stackatick/dyed/black.png",
+      "sha1": "44863a35de45aeea0b13a418ee90138e0c9af78f"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/stackatick/dyed/blue.png",
+      "sha1": "625d7d367856b597b4942aa422e1fd9d6f7c89e2"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/stackatick/dyed/brown.png",
+      "sha1": "b39f8119ce16b16a15953cb8bbd04275dc2de0b5"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/stackatick/dyed/cyan.png",
+      "sha1": "1b37b6eee8635f8cd9b774e4dd89b69b2c16370a"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/stackatick/dyed/gray.png",
+      "sha1": "779780b53a0974a448bc783e97d2646f7d183443"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/stackatick/dyed/green.png",
+      "sha1": "97c0118d032ab4089c9a66c2786b09adb9fbe7b5"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/stackatick/dyed/light_blue.png",
+      "sha1": "ff97775717df339b0e0fa41c49538f000223572a"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/stackatick/dyed/light_gray.png",
+      "sha1": "ac4ee255c7d416ed3656db5958bb744e44763ca9"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/stackatick/dyed/lime.png",
+      "sha1": "1e4c46737acdc5ce7774be279fcfe82f256902bb"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/stackatick/dyed/magenta.png",
+      "sha1": "77fce5cfce30b6fa0251629d8d54f4726f90ba48"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/stackatick/dyed/orange.png",
+      "sha1": "be86dcb2c2cbce51375dac77e6ae2270120c4726"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/stackatick/dyed/pink.png",
+      "sha1": "123283bd9496540e1498f0f10e3315d1e497b8a0"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/stackatick/dyed/purple.png",
+      "sha1": "717ada8fc84e492d7531315f9e597aecf5641080"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/stackatick/dyed/red.png",
+      "sha1": "565a39c0037a33d576b9ebb11df1c2b390cedc6e"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/stackatick/dyed/white.png",
+      "sha1": "f1df6b6eea3321148fbca663c1df103c00f60180"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/stackatick/dyed/yellow.png",
+      "sha1": "d5c40d82d6ecbdfc125bdc36fc8f2613d7b08d61"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/stackatick/stackatick.png",
+      "sha1": "19b581050279609f60e9e5c3587b459a63e92f91"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/stackatick/stackatick_sleeping.png",
+      "sha1": "44a57a8a631bc6f00e9efbadc92c11ddb1892ae7"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/treeper/treeper.png",
+      "sha1": "3122888fa35671ac0a8a95667a4c6e181e9ed8b2"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/treeper/treeper_eyes.png",
+      "sha1": "e50b9dad7828952073bc37fdc26f18add5bb8325"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/treeper/treeper_eyes_burned.png",
+      "sha1": "afdb28e2d18f54279c5dc44a25147db6e64c8226"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/treeper/trooper.png",
+      "sha1": "eb207fcefe57722a0d816ebb3f58b6edba64b8b5"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/treeper/trooper_tame.png",
+      "sha1": "107852c00158c5bc638855a553187720b2998f6a"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/villager/type/cured_bewereager.png",
+      "sha1": "09a154ce91730ca76048d6c020430e3232ba23d6"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/wicked/wicked.png",
+      "sha1": "dc1e50f42ab6ab0772568e698e71f324a69fb211"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/wicked/wicked_eyes.png",
+      "sha1": "5d5a32b1235fdbb8559c3a07b16d2e3a58728138"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/wicked/wicked_fireball.png",
+      "sha1": "ff191a8f9d167684fdc98f375ed8d37f9ef8fcbf"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/wraptor/wraptor.png",
+      "sha1": "f19732aefa7ee0a99f25f4a42fd7d311b7c07bdc"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/wraptor/wraptor_goth.png",
+      "sha1": "c3dbf2fc9c5bdc277ac47b1a3a38be61e1fd8b28"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/wraptor/wraptor_trans.png",
+      "sha1": "b167b74ddc9d35d16ced855bf9e34d50001450f1"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/entity/zombie_villager/type/cured_bewereager.png",
+      "sha1": "731264d5e5840bbc191c84d13dfa33697ff2b35a"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/gui/advancements/backgrounds/species.png",
+      "sha1": "5c0f227e38154b72a53e1df13f06d2e4a3b355e6"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/gui/container/cruncher.png",
+      "sha1": "4cba1c6e83b5d05c2ff5ebd0a473135d6320f768"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/gui/icons.png",
+      "sha1": "2bdfe46ce1a1c94548f5400d6e521fc432159441"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/gui/jei/cruncher_pellet.png",
+      "sha1": "a09cc1b4022d0758f9b5d5db538b8c258b03ed71"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/gui/jei/goober_goo.png",
+      "sha1": "763f48e8d9c8366e4beef4a75098beecbaba8088"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/advancements/logo.png",
+      "sha1": "efc313f33725087a04529be65495904c6e8e4d7a"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/advancements/tab.png",
+      "sha1": "b283344514035294a5d78e5aa35b329bc1640e47"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/advancements/v1.png",
+      "sha1": "274e0396731d2132d316e10f8b9c8c803b24eed1"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/advancements/v2.png",
+      "sha1": "540f1b502445cfc7981d780146ee4404108540f4"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/advancements/v3.png",
+      "sha1": "187ba9c16ddd98d7eec9fae65c7af0c138a1a6dd"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/ancient_pinecone.png",
+      "sha1": "56ca15e5273f1e1c7ebe2da4bb0dc166c8ccb485"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/birt_egg.png",
+      "sha1": "cdad59e5ab58fce8bf69ed202fcfe7d70ccdd0d7"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/birtday_cake.png",
+      "sha1": "90f3705e7dacf1ef4ba961377f6771fce4161800"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/birtday_cake_slice.png",
+      "sha1": "cf61561ca402d7313548e05ce3f91554c9eef271"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/broken_links.png",
+      "sha1": "abdc23f73be2310504a3cdba6e9cc8a1798b8174"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/buddy.png",
+      "sha1": "722964bb2435023415432bd9f5f0bf645b594107"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/coil.png",
+      "sha1": "956f89dc2bcd136af94e60e748a01f48c51fb3a6"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/coil_placing.png",
+      "sha1": "9a3fda8bdeaafe2538620b8cd1e4d105ca2c15a0"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/cracked_wraptor_egg.png",
+      "sha1": "6fb3683500b1a326fd14a895505debc1b2dfeee6"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/crankbow.png",
+      "sha1": "1f627943877425a30f4a825f9da834ce1a96c162"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/crankbow_pulling_0.png",
+      "sha1": "c4f561a0b2aac0ac9088a3ead36ca0c940a0dbea"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/crankbow_pulling_1.png",
+      "sha1": "85775979a883775400cfed6fd46c0b3efb8843a3"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/crankbow_pulling_2.png",
+      "sha1": "c358709e0d46f25be9f4be73ec9c6ec5b7afc9c4"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/crankbow_pulling_3.png",
+      "sha1": "d121487ecd5647402e51ecf6b9d5dd88c975aeeb"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/crankbow_pulling_4.png",
+      "sha1": "8e055a93245d139f6c3a8f68bd2c77fc3c68545e"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/crankbow_small.png",
+      "sha1": "1e80b609b8fa575b5156312058303a589e310a35"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/crankbow_small_pulling_0.png",
+      "sha1": "0228a7f01e89325dac3cb3928c0117e8f7ade635"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/crankbow_small_pulling_1.png",
+      "sha1": "b74a14042bc754b1243b6fb20838b74e9cda92f4"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/crankbow_small_pulling_2.png",
+      "sha1": "f3e52ec4f213c9b163620e7c47081c0ad92f290e"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/crankbow_small_pulling_3.png",
+      "sha1": "1750d3260737d2f59bb3e5ba98878c1f4cdc82e6"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/crankbow_small_pulling_4.png",
+      "sha1": "0d348e1b85dee9154973aac28b159ea644d18160"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/cranktrap.png",
+      "sha1": "9849e20399aa13dca114cb46333ba24f956d2cbd"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/cruncher_egg.png",
+      "sha1": "411b867ca97ef553957002735007d9ae2f0ff8c5"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/deepfish_bucket.png",
+      "sha1": "43f4cc48298d267538282d57b41c661e5eb87304"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/deflector_dummy.png",
+      "sha1": "47463567c71bd6e81a261a55abf68f54e1117a62"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/empty_slot/arrow.png",
+      "sha1": "5b6c2529b187b337b2f618b5ae60afee36b5e068"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/empty_slot/bone.png",
+      "sha1": "eb89e71aef38482f061e651579ff230cfce74c98"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/empty_slot/broken_links.png",
+      "sha1": "4bf6725f8fc221cb3d669d8ec2ac2b672eadadef"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/empty_slot/ender_pearl.png",
+      "sha1": "1c4d6f0d47f3c05f952393938e3dd523550d3f42"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/empty_slot/ghoul_tongue.png",
+      "sha1": "8e8d0c41ba22e8dd89561ca55bb624907e336ee1"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/empty_slot/gold_nugget.png",
+      "sha1": "4e39fc4fe72336dac526f10f2e63fa3234c2519d"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/empty_slot/ingot.png",
+      "sha1": "4b466797f2b50320152098be3e1a13965fc7facf"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/empty_slot/kinetic_core.png",
+      "sha1": "8fcf7ffb77412d0326dd238811e199f3e1c0f335"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/empty_slot/mob_head.png",
+      "sha1": "b266cf32a2d2d5762f8824df1269f7b5bac86dfe"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/empty_slot/nautilus_shell.png",
+      "sha1": "38bab2230e2ad675d7ae5e46e4eb11fedf23d471"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/empty_slot/phantom_membrane.png",
+      "sha1": "fda3c5fef0a36204461039aad1f389fd4adf2642"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/empty_slot/powder.png",
+      "sha1": "9a499df53ce0541cc2b4ecbeabfb106783b7157f"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/empty_slot/prismarine_crystals.png",
+      "sha1": "473f3db515f55df7ff1d7e243b6a0fb9e5874b03"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/empty_slot/prismarine_shard.png",
+      "sha1": "033149329dd0afa0214fcacd36d8aa2a0ee4ccf1"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/empty_slot/rotten_flesh.png",
+      "sha1": "023020f1ff05609b89e38562016a86a0b26ca21c"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/empty_slot/sand.png",
+      "sha1": "fb341d0a9296aea2ffb2e28e75c871f6da13bfed"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/empty_slot/slime_ball.png",
+      "sha1": "69ab962f00439585e5879319254e4399c277a4fb"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/empty_slot/spider_eye.png",
+      "sha1": "87d7796e996e5450e0da454e5bb6007f538d5b19"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/empty_slot/string.png",
+      "sha1": "db710b24d0915f505c046d239a4a0b050f371595"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/empty_slot/tipped_arrow.png",
+      "sha1": "b3729412c60cfb4980b2112862c3e049d2b3f9b3"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/empty_slot/werefang.png",
+      "sha1": "f3f05778407591709206b2d40bfbfa33f122f696"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/empty_slot/wicked_wax.png",
+      "sha1": "2b7860c3474b95a820beba5b54d16d0060aa74aa"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/ghoul_tongue.png",
+      "sha1": "6ec961df918cd80ad3c351b1335abaefc6d851a1"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/harpoon.png",
+      "sha1": "0ab5f4e3752cdd4b2c2f428143e7ffbf66dde8d3"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/harpoon_cast.png",
+      "sha1": "bf58e61641434b44a171261a5ba2c3583a0313d7"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/hopelight.png",
+      "sha1": "b5433edcdb2c936058660f20da11f529945d9557"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/ichor_bottle.png",
+      "sha1": "bc0bd94951edd5a9a7235f21a50e438c7575d9cd"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/monster_meal.png",
+      "sha1": "7c7649af3d6b44889c9aec73a637e14b58d5b273"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/music_disc_dial.png",
+      "sha1": "08bcfa8e9f84a478f6525d10ae91c7b00a85c62f"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/music_disc_lapidarian.png",
+      "sha1": "697a6a751865fd5249aa7d88168638b04f9562b3"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/music_disk_spawner.png",
+      "sha1": "53e5ca519919d665970748d50ad557221e9cefb6"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/painting/the_composition.png",
+      "sha1": "d43c0a1346a3febfda320775cc619942646c9c9f"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/petrified_egg.png",
+      "sha1": "47a595769a881d147ddf032cb220bd7cce7fbc8c"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/smoke_bomb.png",
+      "sha1": "8d1e6f4cde060dff99a7395425f7f78d94901e73"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/speclight.png",
+      "sha1": "6e4741f17edd9f7f42db36e0720fa851cef37566"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/springling_egg.png",
+      "sha1": "6348e8ce5b75cab43d2bfbee114686b1accbed11"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/werefang.png",
+      "sha1": "5677c0f2aad31f2d794081b30d1774ab4b7bf859"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/wicked_dope.png",
+      "sha1": "5e776d63e55756c02874aafb700a33817f40d9df"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/wicked_mask.png",
+      "sha1": "9dd883131efc920f87e1aca4e0dcea054c9bc11e"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/wicked_mask_worn.png",
+      "sha1": "21e03ab4f5e38f54a901cbe363ee35a7d8fad481"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/wicked_swapper.png",
+      "sha1": "df7ab65323d62c44a40e2162497b68be45db04ff"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/wicked_treat.png",
+      "sha1": "f6adff68a4d919aa7ab82a993d9e98cfa1fd7f3b"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/wicked_wax.png",
+      "sha1": "1d8ea3785d29ca6767a8ac4888a422ff8d239211"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/wraptor_egg.png",
+      "sha1": "04b4f7038640cddfb8c34f9263aec641958bcd55"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/item/youth_potion.png",
+      "sha1": "8b64cfd084348abbd8739374ef8aec008928f0a4"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/misc/empty.png",
+      "sha1": "265b89ff79c9e28a6fc392704e1b86ca513746e2"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/mob_effect/birtd.png",
+      "sha1": "51e33c87f3b5988531cebac3e0762d551bd40e70"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/mob_effect/bloodlust.png",
+      "sha1": "aadc513c8a94505b562619a7655f7360bb508b3a"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/mob_effect/combustion.png",
+      "sha1": "28fdfe4aa4e9584e81867d6de8502dc52404850c"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/mob_effect/gut_feeling.png",
+      "sha1": "c1466ec44ef46fa14d6ceec1cbf8b28c9fd07e0f"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/mob_effect/iron_will.png",
+      "sha1": "5760eb88cdd0d3bafa81a0a53fb753c6405a6212"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/mob_effect/snatched.png",
+      "sha1": "a944aad0e7e61e9b3c6d8e9edd20b1c951d81869"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/mob_effect/stuck.png",
+      "sha1": "b0c83425deaa92aeb16292aa560fba7ca004dbcf"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/mob_effect/tanked.png",
+      "sha1": "84fefd8a6780d49d581ace2350f26d5a7ff620cb"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/mob_effect/wither_resistance.png",
+      "sha1": "bcd34e2e1781add5800f6eaf73b90efb9fd75ea4"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/painting/the_composition.png",
+      "sha1": "24940f6f89c7530c74e6555a691e740b022ac9e4"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/ascending_dust1.png",
+      "sha1": "6466949e61a4c1bfc314214d67e89f6bd8b6ef7e"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/ascending_dust2.png",
+      "sha1": "3308edcdc78fc38a3487890b34afdbb98ab11b48"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/ascending_dust3.png",
+      "sha1": "35f025f93f4bf0bfce201f26761d3574d8082549"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/bewereager_howl.png",
+      "sha1": "c305584d58a063f7393ad962d85af487b7adc635"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/bewereager_slow.png",
+      "sha1": "e11289b24b77cff421f730cb5875bd107faf2a04"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/bewereager_speed.png",
+      "sha1": "9ca2dafad019a92ea7415f8d554b7fc0a077a186"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/birtd1.png",
+      "sha1": "bab65b4927eeb005cd5f565ae8e262a5afce68b8"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/birtd2.png",
+      "sha1": "e55264f3bd164585a48371b057df38d0aa613197"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/birtd3.png",
+      "sha1": "2f9d77e93c660c26bed23668aeab28d60404844b"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/broken_link1.png",
+      "sha1": "c4f394928ee98c06b2cbc79b9330efc4de99d6b7"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/broken_link2.png",
+      "sha1": "1d48486cc34489c4fd4d1aa4017f81a1f326efe6"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/broken_link3.png",
+      "sha1": "0aaa93fdeb1055eb0d15df9dd30cd084ee8088f0"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/broken_link4.png",
+      "sha1": "97d81cc0d8814c2cc7950e9f27e063002ad4ce8a"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/broken_link5.png",
+      "sha1": "61535b4fff74f3d4004f106cbd3ce2490d52e45f"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/collected_soul.png",
+      "sha1": "e5f78803dab34166be552cd74035a198d6bc3ade"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/food.png",
+      "sha1": "c844d4c434a06ed7130340ed520e66016f961738"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/ghoul_searching.png",
+      "sha1": "c62026ebf87a1b01c32400dc0e1c1eae15e14858"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/ghoul_searching2.png",
+      "sha1": "192437d1c9420bac8376a16033c4534fd7bc530e"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/hanger_crit1.png",
+      "sha1": "0580cf5348ecdc6078e75494ba6ff099bf0e00c4"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/hanger_crit2.png",
+      "sha1": "aca6123b902609b0d2395da88175f53876bf1d29"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/hanger_crit3.png",
+      "sha1": "b000855a6c7f7b7497432f81cf588fc82abd95b2"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/hanger_crit4.png",
+      "sha1": "ea347b39eba60264f9a67ea9e2f2fadb2076b3fa"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/ichor1.png",
+      "sha1": "d2aa156ffa27213621424e2652536ad070147dba"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/ichor2.png",
+      "sha1": "f289446a609e9e5f3629ff9a62f1693e5885d358"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/ichor3.png",
+      "sha1": "cdaee9b1dbddfb5ffff256f049f565c0cc1667aa"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/kinetic_energy.png",
+      "sha1": "8a120a06961faaf750b467e1595ddc48df2ce045"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/poof.png",
+      "sha1": "54b7fdb98aed22887ea00fccc463bbe834cf1e58"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/snoring.png",
+      "sha1": "b2e2bdba95a5927afc9501d00a30ff7cc287f94d"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/spectralibur.png",
+      "sha1": "5744de95d892794ec0094f2a23f2dc24337b0076"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/spectralibur_released.png",
+      "sha1": "3c3f0c9274397fc951151b6925bcbe54ec6e2618"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/spectre_pop.png",
+      "sha1": "12adc5150bffa059e65951fcbc677b06aa30786b"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/spectre_smoke1.png",
+      "sha1": "49d6489601cebdef8b13008fb7944075b4a6e694"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/spectre_smoke2.png",
+      "sha1": "a01ce4a61744c08cd4b0516d49fe2438785d83c9"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/spectre_smoke3.png",
+      "sha1": "0fe1db8916fafbbff18a80e3bf85328081fb8418"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/spectre_smoke4.png",
+      "sha1": "f235f8590f65c1f07bd8200b81cdcb689c695c50"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/treeper_leaf1.png",
+      "sha1": "4bc04d6ed89bce8691231f667f03082be64282fc"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/treeper_leaf2.png",
+      "sha1": "3f0b57874b0af4ada1ddb941748a2d3aa7c64175"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/treeper_leaf3.png",
+      "sha1": "4bc04d6ed89bce8691231f667f03082be64282fc"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/treeper_leaf4.png",
+      "sha1": "93052b95aa3d1314e45f54dc537f8cf16ec8e24a"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/treeper_leaf5.png",
+      "sha1": "4360d909c3a5f4e3950e788b47c76ba667718c83"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/treeper_leaf6.png",
+      "sha1": "3f0b57874b0af4ada1ddb941748a2d3aa7c64175"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/treeper_leaf7.png",
+      "sha1": "4360d909c3a5f4e3950e788b47c76ba667718c83"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/treeper_leaf8.png",
+      "sha1": "93052b95aa3d1314e45f54dc537f8cf16ec8e24a"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/wicked_ember1.png",
+      "sha1": "91d9c072ac7403d7bc116946a4e3ab8acb7091a6"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/wicked_ember2.png",
+      "sha1": "5fe4ae106f61f18a465abc93d8f94a175c6d6d36"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/wicked_ember3.png",
+      "sha1": "15b629d3e8fa9705d94b8e3c7e1248dd15507fa2"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/wicked_ember4.png",
+      "sha1": "64c7bdb808e492db7ced431f88f8ec62bcd9ec55"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/wicked_ember5.png",
+      "sha1": "afa1bc4548ab76d87a268f93a1a81d0101177d69"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/wicked_ember6.png",
+      "sha1": "d734c49ed8ecc0ee5f6f6f4872fb07ef195d1e20"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/wicked_ember7.png",
+      "sha1": "78e1f1e5cb39806650fe46f972dca5913f219c2e"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/wicked_flame.png",
+      "sha1": "bf07d185b05789bc7d6093c1f612796489eee00e"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/particle/youth_potion.png",
+      "sha1": "15e3120648d083ade02c866ffb840fbf0b164f44"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/pack.mcmeta",
+      "sha1": "ed0447543f171207dabd7a51fe94456365081883"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/pack.png",
+      "sha1": "525da6a52c221dcf9d2af82a6cdbd72a4e197a13"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Vintage/assets/emi/textures/gui/background.png",
@@ -17798,7 +20014,7 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/hummus_external_resource_pack/assets/farmersdelight/lang/en_us.json",
-      "sha1": "b2399ee05bc64445fc6b7f57294bc0aa45e6aaa4"
+      "sha1": "4196560278015a92a4d7458a3c7209195e108d5a"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/hummus_external_resource_pack/assets/farmersdelight/textures/block/rice_roll_medley.png",
@@ -17842,7 +20058,7 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/hummus_external_resource_pack/assets/minecraft/lang/en_us.json",
-      "sha1": "bfac841bdd1311ae235a5eadd18688d4b91b6bab"
+      "sha1": "5e160474e238f3a76062e1d35c89cc222dbb88f2"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/hummus_external_resource_pack/assets/minecraft/textures/block/acacia_planks.png",
@@ -17873,10 +20089,6 @@
       "sha1": "62e04dde1680bb0761bde06442cdcf2632fc41e0"
     },
     {
-      "path": "overrides/config/paxi/resourcepacks/hummus_external_resource_pack/assets/minecraft/textures/block/cobblestone.png",
-      "sha1": "ce1084b211e2f8c41f82ee031223b9f5677f30c5"
-    },
-    {
       "path": "overrides/config/paxi/resourcepacks/hummus_external_resource_pack/assets/minecraft/textures/block/crimson_planks.png",
       "sha1": "bde377d02997dedf3ae394152a529ba3068d752f"
     },
@@ -17901,10 +20113,6 @@
       "sha1": "1ee0f543cd7d18ddfb1cbfd79db4dcd38d45129e"
     },
     {
-      "path": "overrides/config/paxi/resourcepacks/hummus_external_resource_pack/assets/minecraft/textures/block/oak_leaves.png",
-      "sha1": "40681b2f21f4396a0a803a38914b8d7b80dec7ed"
-    },
-    {
       "path": "overrides/config/paxi/resourcepacks/hummus_external_resource_pack/assets/minecraft/textures/block/oak_planks.png",
       "sha1": "6b81179018b67d458023d2195c4529103dc7dd2f"
     },
@@ -17918,7 +20126,7 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/hummus_external_resource_pack/assets/minecraft/textures/block/water_flow.png",
-      "sha1": "31ef6b08ef94eec07a523cf933fd1d9f2d84b85f"
+      "sha1": "d7e26c2f2fbca98d13c572e9ee5689376836d10d"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/hummus_external_resource_pack/assets/minecraft/textures/block/water_flow.png.mcmeta",
@@ -18022,7 +20230,7 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/hummus_external_resource_pack/assets/minecraft/textures/sprite_sheet.aseprite",
-      "sha1": "89a24ac310b91aacc06994fba168d84fa5a79f51"
+      "sha1": "8c768a006cff90d5fb928d9aa650975edce0d686"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/hummus_external_resource_pack/assets/natures_spirit/textures/block/aspen_planks.png",
@@ -18153,6 +20361,10 @@
       "sha1": "5edb9a455fbc4515737173feb15da910451c702c"
     },
     {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/models/block/coconut_leaves.json",
+      "sha1": "b6a0dafd152fe5ae2406956df2b1ff09f801ee77"
+    },
+    {
       "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/anemone.png",
       "sha1": "351fcc8516611f0f58eb4e3ba59d5e5d75b187da"
     },
@@ -18165,8 +20377,60 @@
       "sha1": "d5fa1c7266cb5bb5048ae7441b76444e653b9260"
     },
     {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/chert.png",
+      "sha1": "2f8245626d84234f58fe1f148558b6b29b4b0e12"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/chert_top.png",
+      "sha1": "daddb226f5a5954205e2c9c03439a4c386d777ae"
+    },
+    {
       "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/cobbled_travertine.png",
       "sha1": "a58312c78865ea166bf751d863961510d636c5bf"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/coconut_leaves.png",
+      "sha1": "485290fc2aba207dc6e98115e6563c295f4744f6"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/coconut_leaves_ends.png",
+      "sha1": "06773619255263d774a3ca599fd9f9dc3c53f925"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/coconut_leaves_tip.png",
+      "sha1": "5e1994e2b5e081f082cd7dae471247e228bc73bc"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/coconut_leaves_top.png",
+      "sha1": "db266c29ae1fb5ef2c17ca76300944c32f91f229"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/coconut_thatch.json.aseprite",
+      "sha1": "fcf0ccb92361177fa1d2821d7b6204d793eb97e0"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/coconut_thatch.png",
+      "sha1": "49248342d6c7dcfeb3e39851618d6d2fe2dcf8d2"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/coconut_thatch_end.png",
+      "sha1": "7e52d6a781c99d2c4d837a3db850ecb884a591d2"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/e.aseprite",
+      "sha1": "448f1823aebf6e2982bcb9909efe3f8b6f48d2e7"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/e2.aseprite",
+      "sha1": "e778fe3f792c09fdee1f7a15c862b4770ea0f69c"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/evergreen_thatch.png",
+      "sha1": "50a3235951a71ca6b48839b45a49b5523d42d136"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/evergreen_thatch_end.png",
+      "sha1": "566f85d953318a31b316c22cafc69ae62a2bb012"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/frosty_redwood_leaves.png",
@@ -18177,12 +20441,28 @@
       "sha1": "ce5f4b88d945a1bae09ef8efbc2921bc18a11cba"
     },
     {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/large_lush_fern_bottom.png",
+      "sha1": "580f778650972b6fb82cb95ead080a6130771034"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/large_lush_fern_top.aseprite",
+      "sha1": "c53f19b0ebff9536f7326115cd604e6e8b601733"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/large_lush_fern_top.png",
+      "sha1": "20a31f115639f277ca91599a2526a5609c1f3819"
+    },
+    {
       "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/lavender_bottom.png",
       "sha1": "0f3f461e02d2b4f20d79485900333bcfc5c98eb8"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/lavender_top.png",
       "sha1": "d3a2bb79bd6b3e66ffcbccde639206e476e3b155"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/lush_fern.png",
+      "sha1": "328805866590d7bc69d41c4808fd7067ef0a9a5b"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/melic_grass.png",
@@ -18197,6 +20477,10 @@
       "sha1": "c51cd3a1ca8f649f830f80ef61ce0ad4f029bd3f"
     },
     {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/mossy_cobbled_travertine.aseprite",
+      "sha1": "88a6bd01cc51e6e8bbdd24b3685db4dc0b793b91"
+    },
+    {
       "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/purple_heather.png",
       "sha1": "74694b9fc81b77ee2677cc1648b618ee150e6d5c"
     },
@@ -18205,8 +20489,20 @@
       "sha1": "34f7c2112c6725bd2480e1094d548798960efb53"
     },
     {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/redwood_log.png",
+      "sha1": "40f577c110df69d8393301f369a97279be92ad02"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/rocky_sandy_soil.png",
+      "sha1": "1219af672d21d93c856126c9e45a3e5c3d12d01a"
+    },
+    {
       "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/ruby_blossoms.png",
       "sha1": "0e5b5c1f706478406dff23a03fdfdf0f3846da9c"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/sandy_soil.png",
+      "sha1": "f8c1d9db3cb965d1b253c9674fbd58cfc85d9a76"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/tall_beach_grass_bottom.png",
@@ -18215,6 +20511,18 @@
     {
       "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/tall_beach_grass_top.png",
       "sha1": "92958a097878b8d44cb5e96de5cf0e1cbbeebd8f"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/tall_lush_fern.png",
+      "sha1": "b74a9f8787f247b02d29dae5af8be1a9aa8f0f4b"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/tall_lush_fern_bottom.png",
+      "sha1": "da9c7d32b4f924831662a50e19848a186bac5d0b"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/tall_lush_fern_top.aseprite",
+      "sha1": "c53f19b0ebff9536f7326115cd604e6e8b601733"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/tall_melic_grass_bottom.png",
@@ -18227,6 +20535,14 @@
     {
       "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/white_heather.png",
       "sha1": "d168f01658f0fc5f7bb2fbd10f9a5480b9c5c2bd"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/xeric_thatch.png",
+      "sha1": "1f32ef321db0d1a3506a091cb86e6eb3b50c9138"
+    },
+    {
+      "path": "overrides/config/paxi/resourcepacks/ns_retexture/assets/natures_spirit/textures/block/xeric_thatch_end.png",
+      "sha1": "97547483e1fcb6bf9bb037eb691fed5253ce72c3"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/ns_retexture/pack.mcmeta",
@@ -18253,12 +20569,16 @@
       "sha1": "b8082a41684549ba6cd03389040ffbdd4cd5ef49"
     },
     {
+      "path": "overrides/config/quick-pack.json",
+      "sha1": "4cdf7b1b52da5b90463f42cba2ff52b65b8ae8bd"
+    },
+    {
       "path": "overrides/config/recreative/example_tabs.json.disabled",
       "sha1": "91b00f35d0dc1b4cb00989a1aeac37052c069866"
     },
     {
       "path": "overrides/config/recreative/tabs.json",
-      "sha1": "412cb1cf41b061e0dd6eea6da9965f9e5f65ac2f"
+      "sha1": "c5433c65095c03728dc3f42bcd440be7a230155a"
     },
     {
       "path": "overrides/config/recreative_settings.json",
@@ -18513,6 +20833,10 @@
       "sha1": "443c7415f141a07daa6c932a1eae8bd40dedbcec"
     },
     {
+      "path": "overrides/config/resourceful-config-web.json",
+      "sha1": "f8f7b00bc4c7ae76399857940705b881257a01bd"
+    },
+    {
       "path": "overrides/config/scalablelux.properties",
       "sha1": "39af6efc0e62d6a4f656ee488eb3c4072d8a841a"
     },
@@ -18579,6 +20903,14 @@
     {
       "path": "overrides/config/spawn-server.toml",
       "sha1": "45d1a60f44098bf63d23b039e4ef40bac733baec"
+    },
+    {
+      "path": "overrides/config/species-client.toml",
+      "sha1": "1b71795ee9d6cb6211fac2533699b71c7e431e27"
+    },
+    {
+      "path": "overrides/config/species-server.toml",
+      "sha1": "b72aa361d92978f6810836a4edb07e85ae7b9002"
     },
     {
       "path": "overrides/config/spyglass-improvements/settings.json",
@@ -18675,6 +21007,10 @@
     {
       "path": "overrides/config/streamsreflowing/bank_styles/examples/09_old_2_13_format.json",
       "sha1": "ca5bdd9bd5cf32e71a6b9c1ec37030cfde0d396b"
+    },
+    {
+      "path": "overrides/config/structure_layout_optimizer.jsonc",
+      "sha1": "12aa60b222be5b66d4744e0d02b2232ea20b36f8"
     },
     {
       "path": "overrides/config/structurify.json",
@@ -18801,6 +21137,10 @@
       "sha1": "22df4f5efcb58547957245fcde37666baf9e5f58"
     },
     {
+      "path": "overrides/config/zfastnoise.mixin.properties",
+      "sha1": "f13a2a2d6e51222c332d7b6b78f084b40dc2e42b"
+    },
+    {
       "path": "overrides/data/scholar_loaded_built_in_resource_packs.dat",
       "sha1": "e0a186a5416918484f697c219701c7f1d4cac2cd"
     },
@@ -18826,7 +21166,7 @@
     },
     {
       "path": "overrides/mods/natures_spirit-2.3.3-1.21.1.jar",
-      "sha1": "f2bf735b5ff71ac23d7de469f088cd61a0f83ead"
+      "sha1": "6fb483099aa8cbcc9e402c4a28f09ee4cfe11791"
     },
     {
       "path": "overrides/shaderpacks/miniature-shader-2.18.5.txt",

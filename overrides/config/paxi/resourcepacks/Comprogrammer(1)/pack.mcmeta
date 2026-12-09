@@ -1,0 +1,20 @@
+{
+    "pack": {
+        "pack_format": 15,
+		"supported_formats": {
+            "min_inclusive": 15,
+            "max_inclusive": 90
+        },
+        "description": "so old school, they closed the school down"
+    },
+	"overlays": {
+		"entries": [
+			{
+				"formats": {"min_inclusive": 34, "max_inclusive": 90},
+				"min_format": [34],
+				"max_format": [90],
+				"directory": "21"
+			}
+		]
+	}
+}
