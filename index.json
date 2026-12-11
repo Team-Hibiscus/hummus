@@ -6,7 +6,7 @@
     },
     {
       "path": "content/mods/alfinolib.json",
-      "sha1": "8f22c3fcf25918baf0bbfa445ca838679e39a4b7"
+      "sha1": "645908741c952da894758be89de3ddb456671dba"
     },
     {
       "path": "content/mods/amendments.json",
@@ -1938,7 +1938,7 @@
     },
     {
       "path": "overrides/config/paxi/datapacks/cascades/data/nova_structures/worldgen/structure/trident_trial_monument.json",
-      "sha1": "ce7697d4735aad676b429b8876eef9fe9251d405"
+      "sha1": "7681edb3a9e425d99671d63958d51ee7591acae5"
     },
     {
       "path": "overrides/config/paxi/datapacks/cascades/pack.mcmeta",
@@ -3910,7 +3910,7 @@
     },
     {
       "path": "overrides/config/paxi/datapacks/monolithic_modernity_cascades_1.0.2/pack.mcmeta",
-      "sha1": "21e7bcdc618efb13e38e92a52168f77daf4d4fd9"
+      "sha1": "9f3dce53b597cf6c9d9468c310c3864357212294"
     },
     {
       "path": "overrides/config/paxi/datapacks/ns_shipwreck_variants/data/lithostitched/tags/worldgen/processor_list/shipwreck_palettes.json",
@@ -15486,15 +15486,15 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/lang/en_us.json",
-      "sha1": "6b6719945dc26b012f0270cb878312712b1d6400"
+      "sha1": "ebcfbeb6ebfa1e6714a8f4dfc47c27d603642aba"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/black_flake.json",
-      "sha1": "ee8c42431fdd5ac2221545c1dfb59b0d65c3ad62"
+      "sha1": "a7764c3cdfb814d911873bbd2c7265979382fbe5"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/black_flake_world.json",
-      "sha1": "e19cbc09340adb80eb4274e4e811d62630af551a"
+      "sha1": "d7801c7195ad7b1a8c30d2ab7d637866254fe006"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/black_smoke.json",
@@ -15506,15 +15506,15 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/blot_drop.json",
-      "sha1": "1a05dc1d9a71157c41fdbfb7449c99d17d451b4c"
+      "sha1": "2343c9e833699c375e90087aa7d7fc357a20d07b"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/burn_droplet.json",
-      "sha1": "6b7272b6ae9705553d1bce4d7b2a845c744c6da6"
+      "sha1": "ca2277b5096180751b8a1e372a886dd8097ce442"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/burn_side.json",
-      "sha1": "21d58ce9eeb4b4d5294c58a0a6478a4394b896d0"
+      "sha1": "3d4b4453dfd0b738947cdbead0eda5cb682cb806"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/candle_burst.json",
@@ -15522,7 +15522,7 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/cold_fog.json",
-      "sha1": "85fe7aec77e0a06d83c9f0151fd7f76fd6861837"
+      "sha1": "04de6e342e7d9abc223cde680461d26770fc682b"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/colored_wisp.json",
@@ -15538,7 +15538,7 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/drifting_soul.json",
-      "sha1": "27fd32d7ce3c6bea58eeaeca1c29c0869507f8c1"
+      "sha1": "ee94147e56938aa5b55d5cf49ec19a2e1f39e02e"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/dripping_blood.json",
@@ -15546,15 +15546,15 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/dripping_ectoplasm.json",
-      "sha1": "c6420d4b8d3fdfb11f235ce0de5d5312f93fcb71"
+      "sha1": "843710e4aae08e6dc849c923c265d7473a0a7528"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/ecto_shard.json",
-      "sha1": "9062bd07ff85259ca2a1b741fa459d210a87efcc"
+      "sha1": "2b1ee31af744604cf957dfe208dec309dc65d5bc"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/ectoplasm_rays.json",
-      "sha1": "e1ab103fc7ece1a4a715dbd3df3969eb834c7cb9"
+      "sha1": "f86db896fb42cfb0743fbd9ae680f4c77cd7bd36"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/ectoplasma.json",
@@ -15566,7 +15566,7 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/ectosplash.json",
-      "sha1": "ab6355c91fe7123b4c4970bec0c1b20ea0ce5f02"
+      "sha1": "87ffb9bca29827dadded53cbc2a30cef788036f4"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/enigma_kernel.json",
@@ -15602,19 +15602,19 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/generic_glow.json",
-      "sha1": "8adb99eb61b85d7ba3b2ce0ff8d91004857547ea"
+      "sha1": "52da72dd75172ebd735ab825a766e3164def99ea"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/glacier_effect.json",
-      "sha1": "ee8c42431fdd5ac2221545c1dfb59b0d65c3ad62"
+      "sha1": "a7764c3cdfb814d911873bbd2c7265979382fbe5"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/glowing_dot.json",
-      "sha1": "adc92aed1ece6ac4efbb0f52b5bdf1868aeb40e3"
+      "sha1": "5999bfce1ac5d56d8a7c882bfb118989025596fc"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/glowing_dot_coil.json",
-      "sha1": "adc92aed1ece6ac4efbb0f52b5bdf1868aeb40e3"
+      "sha1": "5999bfce1ac5d56d8a7c882bfb118989025596fc"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/gold_glimmer.json",
@@ -15630,15 +15630,15 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/jne_portal.json",
-      "sha1": "598d17b8a315ad73b9388440dfd150092cefd34f"
+      "sha1": "1a47faf07d9475ed4d40b18efe5b11373333e581"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/large_burst.json",
-      "sha1": "474756bb784fe0f6c5bba92cfdf8115f48924bcb"
+      "sha1": "023aec5ab2ed92dfd4d8fe138b0a4b5c2c0ef903"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/lightspore.json",
-      "sha1": "397c9bec8679c2ac5cbbfe785c1e20d1670ad541"
+      "sha1": "4ffba009e7d87bfa2fe548f927eece5021bcf769"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/magma_cream.json",
@@ -15646,35 +15646,35 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/nether_fog.json",
-      "sha1": "eb7031f8ebb4411645435f243a3d94534dfa536c"
+      "sha1": "eebdc41f4843bfd52ca2d984173717295c0f7b89"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/nightspore.json",
-      "sha1": "84cfbbdec80ccd12043ba489e1580e66907c2ba3"
+      "sha1": "f5ed57700a9cc0dff4dd020a2be9e0861703c890"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/pellet_hit.json",
-      "sha1": "257220b2d46031a81da13416fd9b911178f9e8e8"
+      "sha1": "f1ad1297710eb5b728ecd712e710f949b8b4769d"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/portal_mist.json",
-      "sha1": "1d2b3dd1bdddfdfc62894eb6df019c63c526ae0e"
+      "sha1": "430f07f37df7997ee19801c60f3e5ed6d1a63ce5"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/possession.json",
-      "sha1": "f9809430d33e01eb6394d3826d7d664852391b81"
+      "sha1": "a4e45d4f4272fdd06574eda99d5144639e472e1f"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/pump_shotgun_flash.json",
-      "sha1": "99ae68c8b172962d989412fdfe03fdbe5b694168"
+      "sha1": "9b9a677ea0c137313d0ee719b8c71c9dc8d52668"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/red_explosion.json",
-      "sha1": "a3a50866dc1eacfc43c997acc61279c16489ad80"
+      "sha1": "feb7faab26e7a14af0c37d555976b250a520dc54"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/red_haze.json",
-      "sha1": "cadda0517ec5d77ffb34b9f570429de181035b23"
+      "sha1": "110b25b88922af669e315f0bb9136801cdeb7636"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/red_smoke.json",
@@ -15682,7 +15682,7 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/red_sparkle.json",
-      "sha1": "2c1dc48f11312ba5021c42c26189e4b230db4334"
+      "sha1": "d41907d87f8680ccffc888aa939b2d6160b5012c"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/redstone_explosion.json",
@@ -15694,23 +15694,23 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/redux_dust_blob.json",
-      "sha1": "598d17b8a315ad73b9388440dfd150092cefd34f"
+      "sha1": "1a47faf07d9475ed4d40b18efe5b11373333e581"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/redux_dust_star.json",
-      "sha1": "7335eeae0ca9846513a8a4d15a530091e1329e9e"
+      "sha1": "596e5a97f7cb9569c95a6e48ebcd33e3058025e0"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/redux_poof.json",
-      "sha1": "598d17b8a315ad73b9388440dfd150092cefd34f"
+      "sha1": "1a47faf07d9475ed4d40b18efe5b11373333e581"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/redux_poof_blob.json",
-      "sha1": "598d17b8a315ad73b9388440dfd150092cefd34f"
+      "sha1": "1a47faf07d9475ed4d40b18efe5b11373333e581"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/redux_poof_star.json",
-      "sha1": "7335eeae0ca9846513a8a4d15a530091e1329e9e"
+      "sha1": "596e5a97f7cb9569c95a6e48ebcd33e3058025e0"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/rising_shroomnight.json",
@@ -15722,15 +15722,15 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/shotgun_flash.json",
-      "sha1": "e966f22797221f63e88180646b9b1f6794aea6f7"
+      "sha1": "c51ca7c465b4b403c626c7021678b0606eba90c6"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/shotgun_spark.json",
-      "sha1": "5cef14f499744d3d4f0eb172a084edd140aa2033"
+      "sha1": "607af124da61133f5676333bba20b3e1be086e42"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/silver_glimmer.json",
-      "sha1": "8347fd56bd611a0fbf9c4637fad60e41c8ebf217"
+      "sha1": "ba0d6f0560eaf052ea4b64aa3e6ec73e1865bc9e"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/small_fireball_trail.json",
@@ -15742,7 +15742,7 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/soul_cloud.json",
-      "sha1": "c061f412f7b407d4fbbc32f0079142f04012ec2a"
+      "sha1": "21cdc0ed30720178ebd7bd11d6d92e9063330b1c"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/soul_ember.json",
@@ -15750,11 +15750,11 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/soul_magma.json",
-      "sha1": "8ace1b507283ee44d4308000441ff8e5dcd6864b"
+      "sha1": "736016330eaa89a88d58ff442593d6f73f355989"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/soul_swirl_pop.json",
-      "sha1": "6a0d05b199adf99e90aeae4ec9b6ddcb03c1b2d3"
+      "sha1": "9cc79f24cc6b8d8e2b0ea2848e11a33a9013a168"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/soulblight_smog.json",
@@ -15766,7 +15766,7 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/sparkle.json",
-      "sha1": "48e381a05efeae0b46327d7710a93edd9ce1acb8"
+      "sha1": "f9c4dc984b831555738ad2a16c863aa358ef5970"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/swirl_pop.json",
@@ -15774,11 +15774,11 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/tint_swirl_pop.json",
-      "sha1": "1e402a9237eee00cfed9fb19da8694f0aea51f43"
+      "sha1": "0cf6d3a1af74a2be9524744ede6ecc69a050e859"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/trail_black_flake.json",
-      "sha1": "ee8c42431fdd5ac2221545c1dfb59b0d65c3ad62"
+      "sha1": "a7764c3cdfb814d911873bbd2c7265979382fbe5"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/treacherous_flame.json",
@@ -15798,15 +15798,15 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/will_o_wisp_impact.json",
-      "sha1": "d1deb93c1475c7f68c39041bfcd35af303dd0565"
+      "sha1": "aa83cfb70991e309e466554871c6c7f8b384edac"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/wind_trail.json",
-      "sha1": "fcf8c11b7f9fe24232e22dfe5a6a207c80a9d471"
+      "sha1": "8c7c006263f02ace2c21d2a0cf7e33705ba26fd1"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/windy_ash.json",
-      "sha1": "bf82513e0f8d9b0afa736c9a36e34e42bb555d2b"
+      "sha1": "cbfd81dc4535ed113e25285a4590047adc092e32"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/particles/wisp.json",
@@ -15838,7 +15838,7 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/block/soul_magma.png.mcmeta",
-      "sha1": "ed787928790390a34b33c405fdc75ec37dd749ac"
+      "sha1": "9e96f0e422d9ed4d4964b31ace744680bc9dd0ea"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/block/soul_magma_1.png",
@@ -15850,7 +15850,7 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/block/soul_magma_blend.png.mcmeta",
-      "sha1": "fc887c027893858af5e725d045e692f58f1b1391"
+      "sha1": "f892c0eecadfd6b389dcb9712818b9733d247154"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/block/soul_magma_glow.png",
@@ -15858,7 +15858,7 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/block/soul_magma_glow.png.mcmeta",
-      "sha1": "fc887c027893858af5e725d045e692f58f1b1391"
+      "sha1": "f892c0eecadfd6b389dcb9712818b9733d247154"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/assets/netherexp/textures/entity/apparition.png",
@@ -16118,7 +16118,7 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/pack.mcmeta",
-      "sha1": "fedd9040b9c7d18c342b4d00bb3d83f59486ff9a"
+      "sha1": "7244fb6966149b00eacc85b29025cf3e5d1222ff"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Comprogrammer(1)/pack.png",
@@ -16382,7 +16382,7 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/spectralibur_pedestal_active.png.mcmeta",
-      "sha1": "40bdfa7de1b11856b726fa4091eb9ec3deb9805e"
+      "sha1": "d20ee3a7bc131ca8a240f907583904b94686d30d"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/spectralibur_pedestal_powered.png",
@@ -16390,7 +16390,7 @@
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/spectralibur_pedestal_powered.png.mcmeta",
-      "sha1": "40bdfa7de1b11856b726fa4091eb9ec3deb9805e"
+      "sha1": "d20ee3a7bc131ca8a240f907583904b94686d30d"
     },
     {
       "path": "overrides/config/paxi/resourcepacks/Redisplay-Species/assets/species/textures/block/spectre_glow_base.png",
@@ -21161,8 +21161,8 @@
       "sha1": "e29465b25c641d8a4163ba7abf9a478bbb9a9da9"
     },
     {
-      "path": "overrides/mods/hummus-1.0.1-beta.jar",
-      "sha1": "8437dae57fe0572bf857d1fbae05bc17cffc3684"
+      "path": "overrides/mods/hummus-1.0.2-beta.jar",
+      "sha1": "f8108ece52b06ee9777f3992609671ddadd74b20"
     },
     {
       "path": "overrides/mods/natures_spirit-2.3.3-1.21.1.jar",

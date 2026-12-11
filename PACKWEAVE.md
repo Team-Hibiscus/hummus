@@ -1,6 +1,6 @@
 # Hummus
 
-**Minecraft 1.21.1 · NeoForge 21.1.253**, 158 mods (19 dependencies), 7 resource packs
+**Minecraft 1.21.1 · NeoForge 21.1.253**, 159 mods (19 dependencies), 7 resource packs
 
 ## Contents
 
